@@ -1,0 +1,835 @@
+HUESLIPAPIERASCU
+Version 5
+
+Section Settings
+Chunksize 16
+RightHandedCoordSys 1
+RasterAspect Square
+GridType Rectangles
+Subdivisions 0 10
+GridSpacing 9.000000 pt
+GridLinesWidth 1.000000 pt
+PageBoundariesVisible 1
+ExportBorderVisible 0
+ExportGridVisible 1
+ExportGridUsesSymmetry 0
+ExportMargin 0.500000
+ExportPadding 1.500000 1.500000
+ExportFont Andale Mono
+ExportCompressHeight 1
+ExportComments 1 Slash
+ExportUseCMYK 1
+ExportPrintPagination MultiplePages
+End Section
+
+Section Symbols
+Symbol 0
+Name "Big Dot"
+Ascii O
+Large 1
+InvertBlack 0
+Code "Circle 0 0 7 0 0 0 no fg\n"
+End Symbol
+Symbol 1
+Name "Small Dot"
+Ascii o
+Large 0
+InvertBlack 0
+Code "Circle 0 0 4.5 0 0 0 no fg\n"
+End Symbol
+Symbol 2
+Name "Tiny Dot"
+Ascii .
+Large 0
+InvertBlack 0
+Code "Circle 0 0 9 30 240 0 no fg\n"
+End Symbol
+Symbol 3
+Name "Small Landscape Rectangle"
+Ascii x
+Large 0
+InvertBlack 0
+Code "Rect 2.598076 4.5 -2.598076 -4.5 0 no fg\n"
+End Symbol
+Symbol 4
+Name "Big Landscape Rectangle"
+Ascii X
+Large 1
+InvertBlack 0
+Code "Rect 5.196152 9 -5.196152 -9 0 no fg\n"
+End Symbol
+Symbol 5
+Name "Big Circle"
+Ascii O
+Large 1
+InvertBlack 1
+Code "Circle 0 0 6.5 0 0 1 0 fg\n"
+End Symbol
+Symbol 6
+Name "Small Circle"
+Ascii o
+Large 0
+InvertBlack 1
+Code "Circle 0 0 4 0 0 1 0 fg\n"
+End Symbol
+Symbol 7
+Name "Tiny Circle"
+Ascii .
+Large 0
+InvertBlack 1
+Code "Circle 0 0 1.5 0 0 1 0 fg\n"
+End Symbol
+Symbol 8
+Name "Small Square"
+Ascii x
+Large 0
+InvertBlack 0
+Code "Rect 4.5 4.5 -4.5 -4.5 0 no fg\n"
+End Symbol
+Symbol 9
+Name "Big Square"
+Ascii X
+Large 1
+InvertBlack 0
+Code "Rect 9 9 -9 -9 0 no fg\n"
+End Symbol
+Symbol 10
+Name "Big Circle with Cross"
+Ascii X
+Large 1
+InvertBlack 1
+Code "Circle 0 0 6.5 0 0 1 0 fg\nLine -7.5 -7.5 7.5 7.5 1 0\nLine 7.5 -7.5 -7.5 7.5 1 0\n"
+End Symbol
+Symbol 11
+Name "Small Circle with Cross"
+Ascii x
+Large 0
+InvertBlack 1
+Code "Circle 0 0 4 0 0 1 0 fg\nLine -6 -6 6 6 1 0\nLine 6 -6 -6 6 1 0\n"
+End Symbol
+Symbol 12
+Name "Cross"
+Ascii x
+Large 0
+InvertBlack 0
+Code "Line -4.5 -4.5 4.5 4.5 1 fg\nLine 4.5 -4.5 -4.5 4.5 1 fg\n"
+End Symbol
+Symbol 13
+Name "Small Portrait Rectangle"
+Ascii x
+Large 0
+InvertBlack 0
+Code "Rect 7.794229 4.5 -7.794229 -4.5 0 no fg\n"
+End Symbol
+Symbol 14
+Name "Big Portrait Rectangle"
+Ascii X
+Large 1
+InvertBlack 0
+Code "Rect 15.588457 9 -15.588457 -9 0 no fg\n"
+End Symbol
+Symbol 15
+Name "Big Box with Cross"
+Ascii X
+Large 1
+InvertBlack 1
+Code "Rect 9 9 -9 -9 1 0 fg\nLine -9 -9 9 9 1 0\nLine 9 -9 -9 9 1 0\n"
+End Symbol
+Symbol 16
+Name "Small Box with Cross"
+Ascii x
+Large 0
+InvertBlack 1
+Code "Rect 4.5 4.5 -4.5 -4.5 1 0 fg\nLine -4.5 -4.5 4.5 4.5 1 0\nLine 4.5 -4.5 -4.5 4.5 1 0\n"
+End Symbol
+Symbol 17
+Name "Small Box with Dot"
+Ascii x
+Large 0
+InvertBlack 1
+Code "Rect 4.5 4.5 -4.5 -4.5 1 0 fg\nCircle 0 0 2 0 0 0 no 0\n"
+End Symbol
+Symbol 18
+Name "Small Box"
+Ascii o
+Large 0
+InvertBlack 1
+Code "Rect 4.5 4.5 -4.5 -4.5 1 0 fg\n"
+End Symbol
+Symbol 19
+Name "Big Box"
+Ascii O
+Large 1
+InvertBlack 1
+Code "Rect 9 9 -9 -9 1 0 fg\nTriangle -4 3 5 -2 7 4  0  0 24\n"
+End Symbol
+Symbol 20
+Name "Smiling Face"
+Ascii 5
+Large 1
+InvertBlack 0
+Code "Circle 0 0 9 0 0 1 0 14\nCircle -4 3 2 0 0 0 no 0\nCircle 4 3 2 0 0 0 no 0\nCircle 0 0 5 -160 -20 2 0 no\n"
+End Symbol
+Symbol 21
+Name "Happy face"
+Ascii 4
+Large 1
+InvertBlack 0
+Code "Circle 0 0 9 0 0 1 0 13\nCircle -4 3 2 0 0 0 no 0\nCircle 4 3 2 0 0 0 no 0\nCircle 0 6 10 -120 -60 2 0 no\n"
+End Symbol
+Symbol 22
+Name "Neutral Face"
+Ascii 3
+Large 1
+InvertBlack 0
+Code "Circle 0 0 9 0 0 1 0 12\nCircle -4 3 2 0 0 0 no 0\nCircle 4 3 2 0 0 0 no 0\nLine -5 -2 5 -2 2 0\n"
+End Symbol
+Symbol 23
+Name "Unhappy face"
+Ascii 2
+Large 1
+InvertBlack 0
+Code "Circle 0 0 9 0 0 1 0 11\nCircle -4 3 2 0 0 0 no 0\nCircle 4 3 2 0 0 0 no 0\nCircle 0 -12 10 60 120 2 0 no\n"
+End Symbol
+Symbol 24
+Name "Frowning face"
+Ascii 1
+Large 1
+InvertBlack 0
+Code "Circle 0 0 9 45 90 1 0 10\nCircle -4 3 2 0 0 0 no 0\nCircle 4 3 2 0 0 0 no 0\nCircle 0 -6 5 20 160 2 0 no\n"
+End Symbol
+End Section
+
+Section Layer
+Chunk -96.000000 0.000000
+End Chunk
+Chunk -80.000000 0.000000
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIkAiQCJAIkAiQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiQCJAIkAiQCJAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACgAUAB4AKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQALABUAHwApAAAAAA
+End Chunk
+Chunk -96.000000 16.000000
+End Chunk
+Chunk -80.000000 16.000000
+Data AAAAAAAAAAAAAAAAAAAAAAAAAIkAiQCJAIkAiQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiQCJAIkAiQCJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACJAIkAiQCJAIkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIkAiQCJAIkAiQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiQCJAIkAiQCJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACJAIkAiQCJAIkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIkAiQCJAIkAiQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiQCJAIkAiQCJAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAIADAAWACAAKgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwANABcAIQArAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAA4AGAAiACwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUADwAZACMALQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABgAQABoAJAAuAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHABEAGwAlAC8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAEgAcACYAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACQATAB0AJwAxAAAAAA
+End Chunk
+Chunk -96.000000 32.000000
+Edge
+StartJoin -63.000000 41.000000
+EndJoin -83.000000 39.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -63.000000 45.000000
+EndJoin -83.000000 39.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -63.000000 49.000000
+EndJoin -83.000000 39.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -63.000000 53.000000
+EndJoin -83.000000 39.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -63.000000 55.000000
+EndJoin -83.000000 39.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -63.000000 59.000000
+EndJoin -83.000000 39.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -67.000000 59.000000
+EndJoin -83.000000 39.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -71.000000 59.000000
+EndJoin -83.000000 39.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -75.000000 59.000000
+EndJoin -83.000000 39.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -79.000000 59.000000
+EndJoin -83.000000 39.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -83.000000 59.000000
+EndJoin -83.000000 39.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -83.000000 39.000000
+EndJoin -63.000000 39.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -83.000000 39.000000
+EndJoin -63.000000 43.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -83.000000 39.000000
+EndJoin -63.000000 47.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -83.000000 39.000000
+EndJoin -63.000000 51.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -83.000000 39.000000
+EndJoin -63.000000 57.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -83.000000 39.000000
+EndJoin -65.000000 59.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -83.000000 39.000000
+EndJoin -69.000000 59.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -83.000000 39.000000
+EndJoin -73.000000 59.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -83.000000 39.000000
+EndJoin -77.000000 59.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -83.000000 39.000000
+EndJoin -81.000000 59.000000
+Color 0
+Thickness 2
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+End Chunk
+Chunk -80.000000 32.000000
+End Chunk
+Chunk -96.000000 48.000000
+End Chunk
+Chunk -80.000000 48.000000
+End Chunk
+Chunk -64.000000 0.000000
+End Chunk
+Chunk -64.000000 16.000000
+End Chunk
+Chunk -48.000000 16.000000
+End Chunk
+Chunk -16.000000 0.000000
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk -32.000000 16.000000
+End Chunk
+Chunk -16.000000 16.000000
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk -64.000000 32.000000
+Edge
+StartJoin -51.000000 59.000000
+EndJoin -55.000000 39.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -47.000000 59.000000
+EndJoin -55.000000 39.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -43.000000 59.000000
+EndJoin -55.000000 39.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -39.000000 59.000000
+EndJoin -55.000000 39.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -35.000000 59.000000
+EndJoin -55.000000 39.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -35.000000 55.000000
+EndJoin -55.000000 39.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -35.000000 53.000000
+EndJoin -55.000000 39.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -35.000000 45.000000
+EndJoin -55.000000 39.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -35.000000 41.000000
+EndJoin -55.000000 39.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -35.000000 49.000000
+EndJoin -55.000000 39.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -55.000000 59.000000
+EndJoin -55.000000 39.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -55.000000 39.000000
+EndJoin -53.000000 59.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -55.000000 39.000000
+EndJoin -49.000000 59.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -55.000000 39.000000
+EndJoin -45.000000 59.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -55.000000 39.000000
+EndJoin -41.000000 59.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -55.000000 39.000000
+EndJoin -37.000000 59.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -55.000000 39.000000
+EndJoin -35.000000 57.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -55.000000 39.000000
+EndJoin -35.000000 51.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -55.000000 39.000000
+EndJoin -35.000000 47.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -55.000000 39.000000
+EndJoin -35.000000 43.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -55.000000 39.000000
+EndJoin -35.000000 39.000000
+Color 0
+Thickness 3
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+End Chunk
+Chunk -48.000000 32.000000
+End Chunk
+Chunk -64.000000 48.000000
+End Chunk
+Chunk -48.000000 48.000000
+End Chunk
+Chunk -32.000000 32.000000
+Edge
+StartJoin -27.000000 59.000000
+EndJoin -27.000000 39.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -23.000000 59.000000
+EndJoin -27.000000 39.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -19.000000 59.000000
+EndJoin -27.000000 39.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -15.000000 59.000000
+EndJoin -27.000000 39.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -11.000000 59.000000
+EndJoin -27.000000 39.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -7.000000 59.000000
+EndJoin -27.000000 39.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -7.000000 55.000000
+EndJoin -27.000000 39.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -7.000000 53.000000
+EndJoin -27.000000 39.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -7.000000 49.000000
+EndJoin -27.000000 39.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -7.000000 45.000000
+EndJoin -27.000000 39.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -7.000000 41.000000
+EndJoin -27.000000 39.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -27.000000 39.000000
+EndJoin -25.000000 59.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -27.000000 39.000000
+EndJoin -21.000000 59.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -27.000000 39.000000
+EndJoin -17.000000 59.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -27.000000 39.000000
+EndJoin -13.000000 59.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -27.000000 39.000000
+EndJoin -9.000000 59.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -27.000000 39.000000
+EndJoin -7.000000 57.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -27.000000 39.000000
+EndJoin -7.000000 51.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -27.000000 39.000000
+EndJoin -7.000000 47.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -27.000000 39.000000
+EndJoin -7.000000 43.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+Edge
+StartJoin -27.000000 39.000000
+EndJoin -7.000000 39.000000
+Color 0
+Thickness 4
+StartArrowHead 0
+EndArrowHead 0
+Flags 0
+End Edge
+End Chunk
+Chunk -16.000000 32.000000
+End Chunk
+Chunk -32.000000 48.000000
+End Chunk
+Chunk -16.000000 48.000000
+End Chunk
+Chunk -96.000000 64.000000
+End Chunk
+Chunk -80.000000 64.000000
+End Chunk
+Chunk -64.000000 64.000000
+End Chunk
+Chunk -48.000000 64.000000
+End Chunk
+Chunk -32.000000 64.000000
+End Chunk
+Chunk -16.000000 64.000000
+End Chunk
+End Section

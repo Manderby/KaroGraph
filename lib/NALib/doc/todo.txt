@@ -1,0 +1,22 @@
+
+NALib todos
+
+This file contains notes on what is still missing or needs to be done
+in NALib.
+
+Future
+- Reintroduce volatile buffer sources
+- NAComplexPolar
+- All todos
+- Iterators store start and end.
+- All Container structs can store pointers.
+- make naAtof and parseStringFloat
+- Homogeneous coordinates
+- Range tree
+- Red Black Tree
+- Threadsafety for structs
+- Compression in NAPNG
+- Add ARM, Linux
+- MOB
+- TimeZones
+- NASocket

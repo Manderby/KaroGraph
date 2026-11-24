@@ -1,0 +1,122 @@
+
+set(BusinessDir "src/Business")
+
+set(businessChunkFiles
+  ${BusinessDir}/Chunk/KaroCellChunk.c
+  ${BusinessDir}/Chunk/KaroCellData.c
+  ${BusinessDir}/Chunk/KaroCellData.h
+  ${BusinessDir}/Chunk/KaroChunk.c
+  ${BusinessDir}/Chunk/KaroChunk.h
+  ${BusinessDir}/Chunk/KaroChunkII.h
+  ${BusinessDir}/Chunk/KaroChunkNode.c
+  ${BusinessDir}/Chunk/KaroChunkNode.h
+  ${BusinessDir}/Chunk/KaroObjectChunk.c
+)
+
+set(businessCommandsFiles
+  ${BusinessDir}/Commands/KaroSetCanvasCmd.c
+  ${BusinessDir}/Commands/KaroSetExporterCmd.c
+  ${BusinessDir}/Commands/KaroSubmitLayerContentCmd.c
+)
+
+set(businessElementsFiles
+  ${BusinessDir}/Elements/KaroCell.c
+  ${BusinessDir}/Elements/KaroCell.h
+  ${BusinessDir}/Elements/KaroCurve.c
+  ${BusinessDir}/Elements/KaroCurve.h
+  ${BusinessDir}/Elements/KaroEdge.c
+  ${BusinessDir}/Elements/KaroEdge.h
+  ${BusinessDir}/Elements/KaroElement.c
+  ${BusinessDir}/Elements/KaroElement.h
+  ${BusinessDir}/Elements/KaroHandle.c
+  ${BusinessDir}/Elements/KaroHandle.h
+  ${BusinessDir}/Elements/KaroJoin.c
+  ${BusinessDir}/Elements/KaroJoin.h
+  ${BusinessDir}/Elements/KaroObject.c
+  ${BusinessDir}/Elements/KaroObject.h
+)
+
+set(businessSymbolsFiles
+  ${BusinessDir}/Symbols/KaroPrimitive.c
+  ${BusinessDir}/Symbols/KaroPrimitive.h
+  ${BusinessDir}/Symbols/KaroPrimitiveCircle.c
+  ${BusinessDir}/Symbols/KaroPrimitiveCircle.h
+  ${BusinessDir}/Symbols/KaroPrimitiveLine.c
+  ${BusinessDir}/Symbols/KaroPrimitiveLine.h
+  ${BusinessDir}/Symbols/KaroPrimitiveRect.c
+  ${BusinessDir}/Symbols/KaroPrimitiveRect.h
+  ${BusinessDir}/Symbols/KaroPrimitiveTriangle.c
+  ${BusinessDir}/Symbols/KaroPrimitiveTriangle.h
+  ${BusinessDir}/Symbols/KaroSetSymbolDataCmd.c
+)
+
+set(businessZoneFiles
+  ${BusinessDir}/Zone/KaroTextCursor.c
+  ${BusinessDir}/Zone/KaroTextCursor.h
+  ${BusinessDir}/Zone/KaroToolAction.c
+  ${BusinessDir}/Zone/KaroToolAction.h
+  ${BusinessDir}/Zone/KaroZone.c
+  ${BusinessDir}/Zone/KaroZone.h
+  ${BusinessDir}/Zone/KaroZoneInternal.h
+)
+
+set(businessFiles
+  ${BusinessDir}/CMakeSrcList.txt
+  ${BusinessDir}/KaroCanvas.c
+  ${BusinessDir}/KaroCanvas.h
+  ${BusinessDir}/KaroDocument.c
+  ${BusinessDir}/KaroDocument.h
+  ${BusinessDir}/KaroExporter.c
+  ${BusinessDir}/KaroExporter.h
+  ${BusinessDir}/KaroLayer.c
+  ${BusinessDir}/KaroLayer.h
+  ${BusinessDir}/KaroSubLayer.c
+  ${BusinessDir}/KaroSubLayer.h
+  ${BusinessDir}/KaroSymbolData.c
+  ${BusinessDir}/KaroSymbolData.h
+  ${BusinessDir}/KaroToolStatus.c
+  ${BusinessDir}/KaroToolStatus.h
+  ${BusinessDir}/KaroWork.c
+  ${BusinessDir}/KaroWork.h
+)
+
+
+source_group("src/Business/Chunk" FILES ${businessChunkFiles})
+target_sources(${TARGET_NAME} PRIVATE ${businessChunkFiles})
+
+source_group("src/Business/Commands" FILES ${businessCommandsFiles})
+target_sources(${TARGET_NAME} PRIVATE ${businessCommandsFiles})
+
+source_group("src/Business/Elements" FILES ${businessElementsFiles})
+target_sources(${TARGET_NAME} PRIVATE ${businessElementsFiles})
+
+source_group("src/Business/Symbols" FILES ${businessSymbolsFiles})
+target_sources(${TARGET_NAME} PRIVATE ${businessSymbolsFiles})
+
+source_group("src/Business/Zone" FILES ${businessZoneFiles})
+target_sources(${TARGET_NAME} PRIVATE ${businessZoneFiles})
+
+source_group("src/Business" FILES ${businessFiles})
+target_sources(${TARGET_NAME} PRIVATE ${businessFiles})
+
+
+
+# Copyright Tobias Stamm
+#
+# Permission is hereby granted, free of charge, to any person obtaining a
+# copy of this software and associated documentation files (the “Software”),
+# to deal in the Software without restriction, including without limitation
+# the rights to use, copy, modify, merge, publish, distribute, sublicense,
+# and/or sell copies of the Software, and to permit persons to whom the
+# Software is furnished to do so, subject to the following conditions:
+# 
+# The above copyright notice and this permission notice shall be included
+# in all copies or substantial portions of the Software.
+# 
+# THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS
+# OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+# THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+# FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+# DEALINGS IN THE SOFTWARE.

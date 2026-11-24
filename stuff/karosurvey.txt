@@ -1,0 +1,21 @@
+What system version are you running Karo Graph on?
+
+Are you setting up multiple symbols / colors to use them in the condensed tool palette?
+
+Are you using the symbol keyboard shortcuts 1 2 3 4 and 5?
+
+Are you using the color keyboard shortcuts 6 7 8 9 and 0?
+
+Are you using the crosshair (keyboard shortcut H)
+
+Do you run Karo Graph on a computer with a discrete GPU? (If you don't know, you probably aren't)
+
+Are you using the Brush tool (Keyboard shortcut S)
+
+Do you print?
+
+What features are still missing in your opinion?
+
+What would you miss the most if the developer removed it from the program?
+
+Have you got an example file which the developer might use for publication?

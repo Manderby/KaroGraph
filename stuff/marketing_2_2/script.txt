@@ -1,0 +1,227 @@
+Welcome to Karo Graph Version 2.1
+
+This video shows you how to use the application. If you like what you see, please leave a nice rating and a comment in the app store.
+
+If there is a newer version than 2.1 available, please refer to the latest video for the latest features.
+
+You can find additional help on the website shown here. A link is in the description and there is also a link you can click inside the application.
+
+
+
+When starting up the application for the first time, you are greeted with an empty document and the toolbar.
+
+By pressing the TAB key or by clicking on this little arrow button, the toolbar expands. This is the central hub of everything you can do in KaroGraph.
+
+We will go into detail with this seemengly complicated toolbar later. For now, we go back to the simple, condensed tools window by pressing TAB again.
+
+Note that most of the time, you will not need to see the expanded toolbar at all because Karo Graph has a very intutitive keyboard binding. Simply place the left hand on the keyboard and the right hand on the mouse or electronic pen. This video will indicate the pressed key in the lower left corner.
+
+To demonstrate how to use KaroGraph with the condensed toolbar, we have a first look at the draw tool. If that tool is not yet enabled, we switch to it with the keyboard shortcut D.
+
+On the left hand side of the toolbar, there are 5 symbols which you can use when drawing with the draw tool. Simply click on one of the symbols and start drawing.
+
+You can also choose each of the 5 symbols using the keyboard shortcuts 1, 2, 3, 4 and 5.
+
+On the right hand side, you find 5 colors. These colors can be chosen by simply pressing 6, 7, 8, 9 or 0. Obviously, you can draw the selected symbol on the left with the color on the right.
+
+These 5 symbols and 5 colors are called quick selections, because they can quickly be accessed with the keyboard shortcuts. You can customize the whole row when expanding the tools palette. But we will get to that later.
+
+When the mouse cursor is in the drawing area, you see the current coordinates in the middle of the tools palette. With certain tools, for example the selection tool, you can also see the distance of your current mouse location from the starting point.
+
+
+
+Speaking of selection tool. This tool can be activated by pressing Escape. When you drag your mouse with the selection tool, you select all symbols and objects which are within the purple rectangle.
+
+When you then click and drag one of the selected elements, you can move around the selected contents. When you pressed Command and Option before clicking, you duplicate the selected content.
+
+ If you made a mistake, you can always Undo your changes or redo them with the default keyboard shortcuts command z and command shift z.
+
+
+
+Now, before moving on to other tools, note, that KaroGraph is perfectly capable of being used in fullscreen mode. Simply press the green button of the window and there you are, the whole screen is at your service.
+
+Also note that you can drag the toolbar around by clicking and dragging anywhere in the grey area.
+
+For demonstration purposes, we will now exit fullscreen mode again by pressing the green button on the top left.
+
+
+
+Let's select all with the default keyboard shortcut command A and press delete, to delete the selected contents. You can of course deselect all with the default keyboard shortcut command D.
+
+
+
+Let's have a more detailed look at the expanded tools palette. We press TAB.
+
+On the very top, you find the name of the currently selected document with additional buttons to the left and right.
+
+The buttons to the left will be discussed later in this video.
+
+The two buttons on the right perform undo and redo steps the same way as the default keyboard shortcuts command z and command shift z.
+
+
+
+Now on to the center part of the tools palette.
+
+On the right hand side, there are 50 predefined colors. Simply select one of the quick selections and then select one of the upper colors. The selected quick selection then changes to the selected color above. The quick selections will stay that way even when the tools palette is not expanded.
+
+Very much the same way, on the left hand side, you can see 50 symbols. Let us select the draw tool by either clicking on the draw tool button or by pressing the keyboard shortcut D. Now, simply select one of the quick selections and one of the symbols above.
+
+As you can see, only about 40 symbols are predefined, the other 10 symbols are empty. You are free to customize any of the symbols. The 40 given symbols are just the default symbols but you can change them to whatever you want. You will learn how to do that later on in this video.
+
+The 50 colors are predefined and can not be changed. You find a list of all colors including their distinctive color values in the help documents.
+
+How do you get to the help document? First, there is always the menu bar on top of the screen which has a help menu. This opens up a website with the help contents. You can also get there by clicking the file button and select About and Help. Here, the current version information is shown, including a button which leads you to the help documentation.
+
+Let's have a more detailed look at the File button. It opens up a small menu with the most important commands. Most of them  are self-explanatory. The File entry for example opens up yet another submenu with the default File commands like New, Open and save.
+
+For those interested, the file format of a Karo Graph document is a text-based file format so it should be no problem when you would like to commit KaroGraph documents into your repository using source code management tools like git.
+
+Further in the menu, you can also find familiar entries like print, Help and Quit. We will not discuss these basic entries any further. Some other entries will be discussed shortly. Though for now, we close the file menu again.
+
+
+
+
+Let's discuss basic document handling.
+
+We've already seen the selection tool in action. Right next to it is the hand tool. With it, you can simply move around the canvas. When you have a different tool selected, you can quickly switch to the hand tool by holding space or using the middle mouse button.
+
+At this point, it is good to know that you can zoom in and out the canvas using the keyboard shortcuts COMMAND plus and COMMAND minus. The same can be done using the Magnifying glass icons. Additionally, you can press and hold the OPTION key and scroll smoothly with the mousewheel or even use the pinch gesture on a touchpad.
+
+When you have opened a large document and want to have both an overview as well as a detailed editig area, you can open up additional windows which are all linked together, meaning any change in one window will automatically be reflected in all other windows. Also note that each window remembers, what tool and quickselections has been used. This allows you to customize your working environment arbitrarily. Note that your setup will be stored when saving the document and restored when opening up the document next time.
+
+
+
+
+Next, we look at the different drawing tools.
+
+The draw tool, we already covered. If you can't remember the keyboard shortcut, simply hover over the button to reveal, it is D.
+
+Right next to it is the eraser tool with the keyboard shortcut E. With the eraser, you erase everything which is under your mouse cursor. Depending on your zoom level, this might cover a rather large area. Also note that lines get erased too but not the complete lines. Only the portion where the erasor hovers over gets deleted.
+
+Next is the paint brush tool with the keyboard shortcut S. With it, you can choose a color and colorize the symbols.
+
+
+Then, let's have a look at lines. We close this document and go back to our empty space and zoom in a little.
+
+With the line tool, which has the keyboard shoortcut F, you can simply draw lines. As you may have seen, as soon as the line tool is selected, the lower left quick symbols changed. They show you 5 different line types: Dotted lines, dashed lines and three solid lines with three thicknesses. You can combine these line types with any color.
+
+With the next three draw tools, you can very much the same way draw rectangles with shortcut R, Diamonds with shortcut Q and Hexagons with shortcut W.
+
+The rectangle tool allows you to draw squares by pressing and holding SHIFT. Very much the same way, lines can be limited to a 45 degree angle with SHIFT.
+
+When drawing lines and holding down the COMMAND key, an out-pointing arrow is automatically added to the end of the line. The same way by holding the OPTION key, you can add an in-pointing arrow at the beginning of the line.
+
+To change that arrow or remove it, you need the arrow tool which you can also select with the keyboard shortcut A. Select one of five different Arrowheads and then click on a line ending you would like to change and drag your mouse into the direction the arrow shall be facing. If you keep your mouse in the middle, the arrow gets erased. You can also just place arrows by clicking anywhere on the canvas.
+
+When talking about lines, we also need to talk about editing lines. Use the selection tool to select lines. If you select a line only on one end, you can then drag that line with the other end being fixed at its original place. If you select both ends or select the line without the endings, you can drag around the whole line. If you always want the whole line to be selected, simply press the COMMAND key while selecting. 
+
+Last but not least, there is a very basic text tool with the keyboard shortcut T. with it, you can place some Text at any position you like in any color you like. The vertical line shows you where your text cursor will go to when you press enter. You can change that insertion line by clicking with the mouse or by pressing OPTION-Enter when in text editing mode.
+
+To leave text editing mode, simply press Escape. And as a useful hint, by then pressing escape again, you switch to the selection tool. That said, note that you can simply select text like any other symbol content with the selection tool and move it around freely.
+
+But beware, the text-editing capabilities of Karo Graph are very limited. You can only use ASCII-characters and all characters will overwrite any symbol which was in place.
+
+When being in text edit mode, you can use the arrow keys to move the text cursor around. By pressing OPTION, you can even get between lines. And by pressing SHIFT, you can move faster.
+
+
+
+Let's have a look at bottom six symbols in the tools palette. The zoom buttons have already been discussed. The sybol in the middle is the center tool. Whenever you accidentally moved the document to a place outside of your drawings, simply press this button to go back to the center of you document.
+
+The grid button lets you toggle on or off the grid. You can also use the keyboard shortcut G.
+
+This button activates a crosshair which helps you position you drawing. You can also use the keyboard shortcut H.
+
+The last button toggles on or off a ruler which is shown all around the document. You can also press B. The size of the ruler can be changed in the preferences.
+
+
+
+Speaking of Preferences. Let's open up the file menu and switch to the preferences. You can also use the default keyboard shortcut command comma, our use this separate preferences button. Here, you can define how Karo Graph should behave.
+
+First, by dragging this slider, you can change the ruler size.
+
+Right below it, you find a slider to customize the opacity of the grid shown on screen.
+
+On the left hand side, you can define, how the toolbar shall behave and what it displays. Expert users may want the toolbar to automatically switch to its condensed state when drawing. Additinally, some users prefer more or less information being displayed when hovering toolbar items. For example, you can choose to display the CMYK values of colors or choose to display no hover information at all, except for the coordinates. But let's switch back to the default setting.
+
+The application has been translated to different languages. By default, your system language is chosen but you can choose a different language manually if you desire so. Also note that the translation did not involve any professional linguist, therefore some translations may be strange or even wrong. If you want to help the developer, please report any mistakes by sendin an email. Thank you.
+
+With these two settings, you can choose if you want to flip the scrollwheel for navigating as well as for zooming.
+
+Here, you can select the displaying technology used. You should only need to change this if you experience strange displaying errors which can happen on older systems or machines.
+
+
+
+This setting here in the preferences lets you choose whether you want 2 or 4 spaces replacing pasted text from external applications.
+
+What this means is:
+
+You can simply copy any text from another application and paste it into your Karo Graph document. The text will appear centered at the current mouse position.
+
+This is a nice text.
+Let's copy it.	With	Tabs!
+To Karo Graph!
+
+If your text contains any tab character (which is for example very common in programming code), it will be replaced by either 2 or 4 spaces.
+
+You can of course also copy and paste anything inside of a KaroGraph document by simply selecting it, Copying or Cutting it and then pasteing it with the default keyboard shortcuts command C, commantd X and command V.
+
+
+
+new document, 2x zoom.
+
+(draw heagon portrait)
+
+Now, let's get into a new topic. You can customize your document. When selecting the Canvas option in the files menu, using the keyboard shortcut command I or by pressing the canvas button, you are presented with the canvas settings.
+
+The settings of this page will be stored alongside the document.
+
+You get a selection of different grid types with three aspect ratios: Portrait, Square and Landscape. Depending on that choice, your document changes shape and grid. The portrait and landscape options allow you to create perfectly isometric drawings where hexagons and triangles are equal-sided.
+
+You can choose whether the grid shall display helping lines with a specific subdivision count.
+
+Next, you can precisely define, how the grid shall be spaced. You can specify both the spacing between gridlines and the width of each line. Enter specific values or use the sliders. Additionally, choose the metric best suited for your project. You can choose between Points (which is so called Postscript Point, meaning 1/72 of an inch), Millimeters and Mills (which is 1/1000 of an inch).
+
+These settings will be used when exporting to different file formats as well as for printing.
+
+The same way, page boundaries will be respected when printing. You can directly click this button to get to the page setup and choose to display light blue lines showing you where in the document page boundaries will occur when printing.
+
+
+
+
+Another feature of Karo Graph is the ability to customize symbols. We select the symbols entry from the files menu, use the keyboard shortcut command U or press the symbol editor button. Here on this page, we get a cusomization board for all 50 symbols. Simply select one symbol from the left palette.
+
+On the right hand side, you see a preview of the customized symbol as well as all properties of that symbol.
+
+First, there is the name of the symbol.
+
+In the code textbox, you define, what drawing instructions Karo Graph shall perform for that symbol. With these instructions, you can draw different primitives like Lines, Circles, Rectangles or triangles, each with precise coordinates, line thicknesses as well as the color of the outlines and the filling. The instructions are shown here for quick reference but for a complete description of how to use these instructions, please refer to the help documentation online.
+
+Also, please consult the help documentation online for an explanation of the Invert black ckechbox.
+
+The large-Checkbox defines whether this symbol is considered to be large and hence shall only be drawn every second step.
+
+The ASCII textfield finally depicts what ASCII-character will be used, when the document is exported to a textfile.
+
+
+
+Speaking of exporting:
+
+You can export any file by choosing the export item in the files menu, press command E or click the export button.
+
+Here, you can choose between four different File formats: PDF, SVG, EPS and Text. The last one is espetially interesting for programmers as Karo Graph allows you to export any content to an ASCII representation including automatically added comments.
+
+The former three file formats are some of the most commonly used vector file formats. Simply select the format you like, adjust the spacing to your whatever you need, show or hide the grid and border and press export.
+
+For a complete explanation of what you can do with the export window, please have a look at the help documentation online.
+
+Last but not least, you can print your document with the default shortcut command P. This is basically the same as all the other export formats but you can choose whether to fit the whole document onto one single page or to print it on multiple pages.
+
+
+
+This concludes an overview of the functionalily of the whole Karo Graph application. There are many small details which you will find documented in the help files, so please refer to them for further insights.
+
+If you happen to have feature requests, ideas or found a bug, please do not hesitate to send an email. As an independent developer, I try to do my best to satisfy your needs, but in the same sentence, I ask you to be patient.
+
+If you like this application, please leave a nice rating and comment in the app store and share your creations.
+
+Happy drawing.

@@ -1,0 +1,123 @@
+File Format:
+
+File header
+===========
+
+Document Identification (16 Bytes):
+-----------------------------------
+12 Bytes 7bit-ASCII with 0 in the msb: HUESLIPAPIER
+
+4 Bytes Endianness: Either 0x53555759 for Big Endian or 0x59575553 for Little Endian. In ASCII characters, this is 'SUWY' or 'YWUS' respectively.
+
+After the reading of the endianness, all following values are encoded in this endianness.
+
+Document Structure
+-------------------
+2 Bytes as 16bit unsigned int: Document-Format Version number.
+2 more Bytes defined as flags in the corresponding version.
+4 Bytes unsigned 32 bit int: number of toc entries
+
+followed by Toc entries:
+Each TOC entry has 3 values: First a 32bit unsigned int denoting the type of the entry. The following 4 Bytes are reserved and should be NULL. The last 8 Bytes (as a 64bit unsigned int) denote the address of the corresponding data structure in Bytes from the beginning of the file.
+
+Type 0x00000001: Pages table location in file
+                 Used in Version 1 and 2. Invalid since Version 3
+Type 0x00000002: Data3 data. described below.
+                 Used in Version 3. A better file format will be defined
+                 in a later version.
+
+
+
+Version 3:
+==========
+Flags of the document header: No flags are defined yet. Must be 0x0000.
+
+Data3 symbols and lines:
+2 Byte unsigned int16: width of chunks
+2 Byte unsigned int16: height of chunks
+4 Bytes unsigned int32: number of symbol chunks following
+4 Bytes unsigned int32: number of line chunks following
+1 Byte undefined
+1 Byte undefined
+1 Byte undefined
+1 Byte Raster type.
+
+Followed by a lot of chunks. Each chunk is 8-aligned. Padding bytes must be filled with zero.
+
+4 Bytes signed int32: Recti.pos.x
+4 Bytes signed int32: Recti.pos.y
+chunk.width * chunk.height Bytes: Data
+
+The line chunks follow immediately after the last symbol chunk.
+
+
+
+
+
+Version 1 and 2:
+================
+Flags of the document header: No flags are defined yet. Must be 0x0000.
+
+
+Pages table (4 + 4 + n*8 Bytes):
+----------------------------
+4 Bytes: 32bit unsigned int: Number of pages.
+
+4 Bytes: Reserved. Before Huep 1.3 and fileformat 1, this must be 0
+Starting with 1.3 and fileformat 1, the lower 8 Bits of the 32 Bits denote
+the grid type of the document. This is a hack but will be implemented properly
+as soon as the inifinte canvas is implemented. This will require a completely
+new file format anyway.
+
+Followed by a list of 64bit unsigned int denoting the address of the corresponding data structure in Bytes from the beginning of the file. The list stores exactly the number of addresses as defined by the number of pages.
+
+
+Page (4 + 4 + 4 + (numblocks * 18) + (size of content)):
+------------------------------
+32bit signed int: width of the page in Huesli. Negative values are not permitted.
+32bit signed int: height of the page in Huesli. Negative values are not permitted.
+Note that the width and height are stored in units of Huesli. To compute the number of data points in each dimension, use the formula width*2+1 or height*2+1 respectively.
+
+Followed by a list of blocks:
+32bit unsigned int: Number of blocks.
+
+The data is stored in blocks with a maximal size of 255*255. The blocks can be arranged arbitrary in the list.
+Each list entry has 12 Bytes:
+32bit signed int: offset.x in page in data points (not Huesli).
+32bit signed int: offset.y in page in data points (not Huesli).
+8bit unsigned int: width of block
+8bit unsigned int: height of block
+64bit unsigned int: address of content (aligned to 8 Byte). Padding data is undefined.
+
+
+Also the data within the blocks are arranged column-first, starting in the upper left corner. The very first (top left) data entry of the whole page is stored at the top-left position within the very first block. If a block is not fully filled (which can happen at the boundaries of the page), it has exactly the size needed to contain all data. This means that these blocks are smaller-equal than 255*255.
+
+Followed by an array of 8bit unsigned char containing the data. 
+
+
+
+
+
+The canvas and the grid:
+A document window represents the canvas of the document. The editable area is presented with a grid. This grid defines the cells (Hüsli) of the document. Each cell on the grid is split into half-cells and any symbol can be placed on any half-cell position.
+
+This grid is intended for the following use:
+- Text characters are usually placed on positions inside of full cells.
+- Lines, arrows and dots are usually placed on the grid positions.
+But you are free to mix the positions as you like.
+
+
+
+Text-Tool:
+The text tool will place ASCII characters on the canvas. Click with the mouse on the grid to position the text cursor and start typing.
+
+Once you set the text cursor, you are in text editing mode. To exit the text editing mode, press ESC. You can also exit text editing mode by selecting a different tool in the Tools window with the mouse or by clicking outside the grid. Once exiting the text editing mode, the text cursor position is lost and must be set anew next time.
+
+The intended position of Text on the grid is inside a full cell, but you are free to place the cursor on any half gridstep.
+
+The text editing capabilities are very limited:
+- Only the printable characters of 7 bit ASCII are allowed.
+- There is no insert mode, meaning: letters get overwritten and not shifted.
+- Pressing ENTER or reaching the end of the canvas on the right while typing will automatically move the text cursor vertically to the next line, which is 1 full gridstep below, or 2 half gridsteps respectively. Horizontally, the text cursor will be placed on the first column, see next point.
+- The first column of text placement is remembered. Meaning when reaching the end of a line, the cursor moves to the next line and back to the first column. The same thing happens when ENTER is pressed. As soon as the text cursor is placed with the mouse, or with the arrow keys, the first column is reset anew.
+- When using the text tool, BACKSPACE and DELETE remove ASCII characters but not other symbols. DELETE will simply remove the character at the text cursor. BACKSPACE will move the text cursor one character left and remove the character at that position if there is a character at that position. Otherwise it will do nothing. BACKSPACE and DELETE will not reset the first column.

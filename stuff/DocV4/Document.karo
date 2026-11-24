@@ -1,0 +1,3555 @@
+HUESLIPAPIERASCU
+Version 4
+
+Section Settings
+Chunksize 16
+End Section
+
+Section Symbols
+Symbol 0
+Name "Big Dot"
+Ascii O
+Large 1
+InvertBlack 0
+Code "Circle 0 0 7 0 0 0 no fg\n"
+End Symbol
+Symbol 1
+Name "Small Dot"
+Ascii o
+Large 0
+InvertBlack 0
+Code "Circle 0 0 4.5 0 0 0 no fg\n"
+End Symbol
+Symbol 2
+Name "Tiny Dot"
+Ascii .
+Large 0
+InvertBlack 0
+Code "Circle 0 0 2 0 0 0 no fg\n"
+End Symbol
+Symbol 3
+Name "Small Landscape Square"
+Ascii x
+Large 0
+InvertBlack 0
+Code "Rect 2.598076 4.5 -2.598076 -4.5 0 no fg\n"
+End Symbol
+Symbol 4
+Name "Big Landscape Square"
+Ascii X
+Large 1
+InvertBlack 0
+Code "Rect 5.196152 9 -5.196152 -9 0 no fg\n"
+End Symbol
+Symbol 5
+Name "Big Circle"
+Ascii O
+Large 1
+InvertBlack 1
+Code "Circle 0 0 6.5 0 0 1 0 fg\n"
+End Symbol
+Symbol 6
+Name "Small Circle"
+Ascii o
+Large 0
+InvertBlack 1
+Code "Circle 0 0 4 0 0 1 0 fg\n"
+End Symbol
+Symbol 7
+Name "Tiny Circle"
+Ascii .
+Large 0
+InvertBlack 1
+Code "Circle 0 0 1.5 0 0 1 0 fg\n"
+End Symbol
+Symbol 8
+Name "Small Square"
+Ascii x
+Large 0
+InvertBlack 0
+Code "Rect 4.5 4.5 -4.5 -4.5 0 no fg\n"
+End Symbol
+Symbol 9
+Name "Big Square"
+Ascii X
+Large 1
+InvertBlack 0
+Code "Rect 9 9 -9 -9 0 no fg\n"
+End Symbol
+Symbol 10
+Name "Big Circle with Cross"
+Ascii X
+Large 1
+InvertBlack 1
+Code "Circle 0 0 6.5 0 0 1 0 fg\nLine -7.5 -7.5 7.5 7.5 1 0\nLine 7.5 -7.5 -7.5 7.5 1 0\n"
+End Symbol
+Symbol 11
+Name "Small Circle with Cross"
+Ascii x
+Large 0
+InvertBlack 1
+Code "Circle 0 0 4 0 0 1 0 fg\nLine -6 -6 6 6 1 0\nLine 6 -6 -6 6 1 0\n"
+End Symbol
+Symbol 12
+Name "Cross"
+Ascii x
+Large 0
+InvertBlack 0
+Code "Line -4.5 -4.5 4.5 4.5 1 fg\nLine 4.5 -4.5 -4.5 4.5 1 fg\n"
+End Symbol
+Symbol 13
+Name "Small Portrait Square"
+Ascii x
+Large 0
+InvertBlack 0
+Code "Rect 7.794229 4.5 -7.794229 -4.5 0 no fg\n"
+End Symbol
+Symbol 14
+Name "Big Portrait Square"
+Ascii X
+Large 1
+InvertBlack 0
+Code "Rect 15.588457 9 -15.588457 -9 0 no fg\n"
+End Symbol
+Symbol 15
+Name "Big Box with Cross"
+Ascii X
+Large 1
+InvertBlack 1
+Code "Rect 9 9 -9 -9 1 0 fg\nLine -9 -9 9 9 1 0\nLine 9 -9 -9 9 1 0\n"
+End Symbol
+Symbol 16
+Name "Small Box with Cross"
+Ascii x
+Large 0
+InvertBlack 1
+Code "Rect 4.5 4.5 -4.5 -4.5 1 0 fg\nLine -4.5 -4.5 4.5 4.5 1 0\nLine 4.5 -4.5 -4.5 4.5 1 0\n"
+End Symbol
+Symbol 17
+Name "Small Box with Dot"
+Ascii x
+Large 0
+InvertBlack 1
+Code "Rect 4.5 4.5 -4.5 -4.5 1 0 fg\nCircle 0 0 2 0 0 0 no 0\n"
+End Symbol
+Symbol 18
+Name "Small Box"
+Ascii o
+Large 0
+InvertBlack 1
+Code "Rect 4.5 4.5 -4.5 -4.5 1 0 fg\n"
+End Symbol
+Symbol 19
+Name "Big Box"
+Ascii O
+Large 1
+InvertBlack 1
+Code "Rect 9 9 -9 -9 1 0 fg\n"
+End Symbol
+Symbol 20
+Name "Smiling Face"
+Ascii 5
+Large 1
+InvertBlack 0
+Code "Circle 0 0 9 0 0 1 0 14\nCircle -4 3 2 0 0 0 no 0\nCircle 4 3 2 0 0 0 no 0\nCircle 0 0 5 -160 -20 2 0 no\n"
+End Symbol
+Symbol 21
+Name "Happy face"
+Ascii 4
+Large 1
+InvertBlack 0
+Code "Circle 0 0 9 0 0 1 0 13\nCircle -4 3 2 0 0 0 no 0\nCircle 4 3 2 0 0 0 no 0\nCircle 0 6 10 -120 -60 2 0 no\n"
+End Symbol
+Symbol 22
+Name "Neutral Face"
+Ascii 3
+Large 1
+InvertBlack 0
+Code "Circle 0 0 9 0 0 1 0 12\nCircle -4 3 2 0 0 0 no 0\nCircle 4 3 2 0 0 0 no 0\nLine -5 -2 5 -2 2 0\n"
+End Symbol
+Symbol 23
+Name "Unhappy face"
+Ascii 2
+Large 1
+InvertBlack 0
+Code "Circle 0 0 9 0 0 1 0 11\nCircle -4 3 2 0 0 0 no 0\nCircle 4 3 2 0 0 0 no 0\nCircle 0 -12 10 60 120 2 0 no\n"
+End Symbol
+Symbol 24
+Name "Frowning face"
+Ascii 1
+Large 1
+InvertBlack 0
+Code "Circle 0 0 9 0 0 1 0 10\nCircle -4 3 2 0 0 0 no 0\nCircle 4 3 2 0 0 0 no 0\nCircle 0 -6 5 20 160 2 0 no\n"
+End Symbol
+End Section
+
+Section Layer
+Chunk -496 -192
+End Chunk
+Chunk -512 -176
+End Chunk
+Chunk -496 -176
+End Chunk
+Chunk -528 -160
+End Chunk
+Chunk -544 -144
+End Chunk
+Chunk -528 -144
+End Chunk
+Chunk -512 -160
+End Chunk
+Chunk -496 -160
+End Chunk
+Chunk -512 -144
+End Chunk
+Chunk -496 -144
+End Chunk
+Chunk -544 -128
+End Chunk
+Chunk -528 -128
+End Chunk
+Chunk -544 -112
+End Chunk
+Chunk -528 -112
+End Chunk
+Chunk -512 -128
+End Chunk
+Chunk -496 -128
+End Chunk
+Chunk -512 -112
+End Chunk
+Chunk -496 -112
+End Chunk
+Chunk -544 -96
+End Chunk
+Chunk -528 -96
+End Chunk
+Chunk -544 -80
+End Chunk
+Chunk -528 -80
+End Chunk
+Chunk -512 -96
+End Chunk
+Chunk -496 -96
+End Chunk
+Chunk -512 -80
+End Chunk
+Chunk -496 -80
+End Chunk
+Chunk -544 -64
+End Chunk
+Chunk -528 -64
+End Chunk
+Chunk -544 -48
+End Chunk
+Chunk -528 -48
+End Chunk
+Chunk -512 -64
+End Chunk
+Chunk -496 -64
+End Chunk
+Chunk -512 -48
+End Chunk
+Chunk -496 -48
+End Chunk
+Chunk -544 -32
+End Chunk
+Chunk -528 -32
+End Chunk
+Chunk -544 -16
+End Chunk
+Chunk -528 -16
+End Chunk
+Chunk -512 -32
+End Chunk
+Chunk -496 -32
+End Chunk
+Chunk -512 -16
+End Chunk
+Chunk -496 -16
+End Chunk
+Chunk -464 -208
+End Chunk
+Chunk -448 -208
+End Chunk
+Chunk -432 -208
+End Chunk
+Chunk -384 -240
+End Chunk
+Chunk -368 -240
+End Chunk
+Chunk -416 -224
+End Chunk
+Chunk -400 -224
+End Chunk
+Chunk -416 -208
+End Chunk
+Chunk -400 -208
+End Chunk
+Chunk -384 -224
+End Chunk
+Chunk -368 -224
+End Chunk
+Chunk -384 -208
+End Chunk
+Chunk -368 -208
+End Chunk
+Chunk -480 -192
+End Chunk
+Chunk -464 -192
+End Chunk
+Chunk -480 -176
+End Chunk
+Chunk -464 -176
+End Chunk
+Chunk -448 -192
+End Chunk
+Chunk -432 -192
+End Chunk
+Chunk -448 -176
+End Chunk
+Chunk -432 -176
+End Chunk
+Chunk -480 -160
+End Chunk
+Chunk -464 -160
+End Chunk
+Chunk -480 -144
+End Chunk
+Chunk -464 -144
+End Chunk
+Chunk -448 -160
+End Chunk
+Chunk -432 -160
+End Chunk
+Chunk -448 -144
+End Chunk
+Chunk -432 -144
+End Chunk
+Chunk -416 -192
+End Chunk
+Chunk -400 -192
+End Chunk
+Chunk -416 -176
+End Chunk
+Chunk -400 -176
+End Chunk
+Chunk -384 -192
+End Chunk
+Chunk -368 -192
+End Chunk
+Chunk -384 -176
+End Chunk
+Chunk -368 -176
+End Chunk
+Chunk -416 -160
+End Chunk
+Chunk -400 -160
+End Chunk
+Chunk -416 -144
+End Chunk
+Chunk -400 -144
+End Chunk
+Chunk -384 -160
+End Chunk
+Chunk -368 -160
+End Chunk
+Chunk -384 -144
+End Chunk
+Chunk -368 -144
+End Chunk
+Chunk -352 -240
+End Chunk
+Chunk -336 -240
+End Chunk
+Chunk -320 -240
+End Chunk
+Chunk -304 -240
+End Chunk
+Chunk -352 -224
+End Chunk
+Chunk -336 -224
+End Chunk
+Chunk -352 -208
+End Chunk
+Chunk -336 -208
+End Chunk
+Chunk -320 -224
+End Chunk
+Chunk -304 -224
+End Chunk
+Chunk -320 -208
+End Chunk
+Chunk -304 -208
+End Chunk
+Chunk -288 -240
+End Chunk
+Chunk -272 -240
+End Chunk
+Chunk -256 -240
+End Chunk
+Chunk -240 -240
+End Chunk
+Chunk -288 -224
+End Chunk
+Chunk -272 -224
+End Chunk
+Chunk -288 -208
+End Chunk
+Chunk -272 -208
+End Chunk
+Chunk -256 -224
+End Chunk
+Chunk -240 -224
+End Chunk
+Chunk -256 -208
+End Chunk
+Chunk -240 -208
+End Chunk
+Chunk -352 -192
+End Chunk
+Chunk -336 -192
+End Chunk
+Chunk -352 -176
+End Chunk
+Chunk -336 -176
+End Chunk
+Chunk -320 -192
+End Chunk
+Chunk -304 -192
+End Chunk
+Chunk -320 -176
+End Chunk
+Chunk -304 -176
+End Chunk
+Chunk -352 -160
+End Chunk
+Chunk -336 -160
+End Chunk
+Chunk -352 -144
+End Chunk
+Chunk -336 -144
+End Chunk
+Chunk -320 -160
+End Chunk
+Chunk -304 -160
+End Chunk
+Chunk -320 -144
+End Chunk
+Chunk -304 -144
+End Chunk
+Chunk -288 -192
+End Chunk
+Chunk -272 -192
+End Chunk
+Chunk -288 -176
+End Chunk
+Chunk -272 -176
+End Chunk
+Chunk -256 -192
+End Chunk
+Chunk -240 -192
+End Chunk
+Chunk -256 -176
+End Chunk
+Chunk -240 -176
+End Chunk
+Chunk -288 -160
+End Chunk
+Chunk -272 -160
+End Chunk
+Chunk -288 -144
+End Chunk
+Chunk -272 -144
+End Chunk
+Chunk -256 -160
+End Chunk
+Chunk -240 -160
+End Chunk
+Chunk -256 -144
+End Chunk
+Chunk -240 -144
+End Chunk
+Chunk -480 -128
+End Chunk
+Chunk -464 -128
+End Chunk
+Chunk -480 -112
+End Chunk
+Chunk -464 -112
+End Chunk
+Chunk -448 -128
+End Chunk
+Chunk -432 -128
+End Chunk
+Chunk -448 -112
+End Chunk
+Chunk -432 -112
+End Chunk
+Chunk -480 -96
+End Chunk
+Chunk -464 -96
+End Chunk
+Chunk -480 -80
+End Chunk
+Chunk -464 -80
+End Chunk
+Chunk -448 -96
+End Chunk
+Chunk -432 -96
+End Chunk
+Chunk -448 -80
+End Chunk
+Chunk -432 -80
+End Chunk
+Chunk -416 -128
+End Chunk
+Chunk -400 -128
+End Chunk
+Chunk -416 -112
+End Chunk
+Chunk -400 -112
+End Chunk
+Chunk -384 -128
+End Chunk
+Chunk -368 -128
+End Chunk
+Chunk -384 -112
+End Chunk
+Chunk -368 -112
+End Chunk
+Chunk -416 -96
+End Chunk
+Chunk -400 -96
+End Chunk
+Chunk -416 -80
+End Chunk
+Chunk -400 -80
+End Chunk
+Chunk -384 -96
+End Chunk
+Chunk -368 -96
+End Chunk
+Chunk -384 -80
+End Chunk
+Chunk -368 -80
+End Chunk
+Chunk -480 -64
+End Chunk
+Chunk -464 -64
+End Chunk
+Chunk -480 -48
+End Chunk
+Chunk -464 -48
+End Chunk
+Chunk -448 -64
+End Chunk
+Chunk -432 -64
+End Chunk
+Chunk -448 -48
+End Chunk
+Chunk -432 -48
+End Chunk
+Chunk -480 -32
+End Chunk
+Chunk -464 -32
+End Chunk
+Chunk -480 -16
+End Chunk
+Chunk -464 -16
+End Chunk
+Chunk -448 -32
+End Chunk
+Chunk -432 -32
+End Chunk
+Chunk -448 -16
+End Chunk
+Chunk -432 -16
+End Chunk
+Chunk -416 -64
+End Chunk
+Chunk -400 -64
+End Chunk
+Chunk -416 -48
+End Chunk
+Chunk -400 -48
+End Chunk
+Chunk -384 -64
+End Chunk
+Chunk -368 -64
+End Chunk
+Chunk -384 -48
+End Chunk
+Chunk -368 -48
+End Chunk
+Chunk -416 -32
+End Chunk
+Chunk -400 -32
+End Chunk
+Chunk -416 -16
+End Chunk
+Chunk -400 -16
+End Chunk
+Chunk -384 -32
+End Chunk
+Chunk -368 -32
+End Chunk
+Chunk -384 -16
+End Chunk
+Chunk -368 -16
+End Chunk
+Chunk -352 -128
+End Chunk
+Chunk -336 -128
+End Chunk
+Chunk -352 -112
+End Chunk
+Chunk -336 -112
+End Chunk
+Chunk -320 -128
+End Chunk
+Chunk -304 -128
+End Chunk
+Chunk -320 -112
+End Chunk
+Chunk -304 -112
+End Chunk
+Chunk -352 -96
+End Chunk
+Chunk -336 -96
+End Chunk
+Chunk -352 -80
+End Chunk
+Chunk -336 -80
+End Chunk
+Chunk -320 -96
+End Chunk
+Chunk -304 -96
+End Chunk
+Chunk -320 -80
+End Chunk
+Chunk -304 -80
+End Chunk
+Chunk -288 -128
+End Chunk
+Chunk -272 -128
+End Chunk
+Chunk -288 -112
+End Chunk
+Chunk -272 -112
+End Chunk
+Chunk -256 -128
+End Chunk
+Chunk -240 -128
+End Chunk
+Chunk -256 -112
+End Chunk
+Chunk -240 -112
+End Chunk
+Chunk -288 -96
+End Chunk
+Chunk -272 -96
+End Chunk
+Chunk -288 -80
+End Chunk
+Chunk -272 -80
+End Chunk
+Chunk -256 -96
+End Chunk
+Chunk -240 -96
+End Chunk
+Chunk -256 -80
+End Chunk
+Chunk -240 -80
+End Chunk
+Chunk -352 -64
+End Chunk
+Chunk -336 -64
+End Chunk
+Chunk -352 -48
+End Chunk
+Chunk -336 -48
+End Chunk
+Chunk -320 -64
+End Chunk
+Chunk -304 -64
+End Chunk
+Chunk -320 -48
+End Chunk
+Chunk -304 -48
+End Chunk
+Chunk -352 -32
+End Chunk
+Chunk -336 -32
+End Chunk
+Chunk -352 -16
+End Chunk
+Chunk -336 -16
+End Chunk
+Chunk -320 -32
+End Chunk
+Chunk -304 -32
+End Chunk
+Chunk -320 -16
+End Chunk
+Chunk -304 -16
+End Chunk
+Chunk -288 -64
+End Chunk
+Chunk -272 -64
+End Chunk
+Chunk -288 -48
+End Chunk
+Chunk -272 -48
+End Chunk
+Chunk -256 -64
+End Chunk
+Chunk -240 -64
+End Chunk
+Chunk -256 -48
+End Chunk
+Chunk -240 -48
+End Chunk
+Chunk -288 -32
+End Chunk
+Chunk -272 -32
+End Chunk
+Chunk -288 -16
+End Chunk
+Chunk -272 -16
+End Chunk
+Chunk -256 -32
+End Chunk
+Chunk -240 -32
+End Chunk
+Chunk -256 -16
+End Chunk
+Chunk -240 -16
+End Chunk
+Chunk -544 0
+End Chunk
+Chunk -528 0
+End Chunk
+Chunk -544 16
+End Chunk
+Chunk -528 16
+End Chunk
+Chunk -512 0
+End Chunk
+Chunk -496 0
+End Chunk
+Chunk -512 16
+End Chunk
+Chunk -496 16
+End Chunk
+Chunk -544 32
+End Chunk
+Chunk -528 32
+End Chunk
+Chunk -544 48
+End Chunk
+Chunk -528 48
+End Chunk
+Chunk -512 32
+End Chunk
+Chunk -496 32
+End Chunk
+Chunk -512 48
+End Chunk
+Chunk -496 48
+End Chunk
+Chunk -544 64
+End Chunk
+Chunk -528 64
+End Chunk
+Chunk -544 80
+End Chunk
+Chunk -528 80
+End Chunk
+Chunk -512 64
+End Chunk
+Chunk -496 64
+End Chunk
+Chunk -512 80
+End Chunk
+Chunk -496 80
+End Chunk
+Chunk -544 96
+End Chunk
+Chunk -528 96
+End Chunk
+Chunk -544 112
+End Chunk
+Chunk -528 112
+End Chunk
+Chunk -512 96
+End Chunk
+Chunk -496 96
+End Chunk
+Chunk -512 112
+End Chunk
+Chunk -496 112
+End Chunk
+Chunk -544 128
+End Chunk
+Chunk -528 128
+End Chunk
+Chunk -544 144
+End Chunk
+Chunk -528 144
+End Chunk
+Chunk -512 128
+End Chunk
+Chunk -496 128
+End Chunk
+Chunk -512 144
+End Chunk
+Chunk -496 144
+End Chunk
+Chunk -544 160
+End Chunk
+Chunk -528 160
+End Chunk
+Chunk -512 160
+End Chunk
+Chunk -496 160
+End Chunk
+Chunk -496 176
+End Chunk
+Chunk -496 192
+End Chunk
+Chunk -480 0
+End Chunk
+Chunk -464 0
+End Chunk
+Chunk -480 16
+End Chunk
+Chunk -464 16
+End Chunk
+Chunk -448 0
+End Chunk
+Chunk -432 0
+End Chunk
+Chunk -448 16
+End Chunk
+Chunk -432 16
+End Chunk
+Chunk -480 32
+End Chunk
+Chunk -464 32
+End Chunk
+Chunk -480 48
+End Chunk
+Chunk -464 48
+End Chunk
+Chunk -448 32
+End Chunk
+Chunk -432 32
+End Chunk
+Chunk -448 48
+End Chunk
+Chunk -432 48
+End Chunk
+Chunk -416 0
+End Chunk
+Chunk -400 0
+End Chunk
+Chunk -416 16
+End Chunk
+Chunk -400 16
+End Chunk
+Chunk -384 0
+End Chunk
+Chunk -368 0
+End Chunk
+Chunk -384 16
+End Chunk
+Chunk -368 16
+End Chunk
+Chunk -416 32
+End Chunk
+Chunk -400 32
+End Chunk
+Chunk -416 48
+End Chunk
+Chunk -400 48
+End Chunk
+Chunk -384 32
+End Chunk
+Chunk -368 32
+End Chunk
+Chunk -384 48
+End Chunk
+Chunk -368 48
+End Chunk
+Chunk -480 64
+End Chunk
+Chunk -464 64
+End Chunk
+Chunk -480 80
+End Chunk
+Chunk -464 80
+End Chunk
+Chunk -448 64
+End Chunk
+Chunk -432 64
+End Chunk
+Chunk -448 80
+End Chunk
+Chunk -432 80
+End Chunk
+Chunk -480 96
+End Chunk
+Chunk -464 96
+End Chunk
+Chunk -480 112
+End Chunk
+Chunk -464 112
+End Chunk
+Chunk -448 96
+End Chunk
+Chunk -432 96
+End Chunk
+Chunk -448 112
+End Chunk
+Chunk -432 112
+End Chunk
+Chunk -416 64
+End Chunk
+Chunk -400 64
+End Chunk
+Chunk -416 80
+End Chunk
+Chunk -400 80
+End Chunk
+Chunk -384 64
+End Chunk
+Chunk -368 64
+End Chunk
+Chunk -384 80
+End Chunk
+Chunk -368 80
+End Chunk
+Chunk -416 96
+End Chunk
+Chunk -400 96
+End Chunk
+Chunk -416 112
+End Chunk
+Chunk -400 112
+End Chunk
+Chunk -384 96
+End Chunk
+Chunk -368 96
+End Chunk
+Chunk -384 112
+End Chunk
+Chunk -368 112
+End Chunk
+Chunk -352 0
+End Chunk
+Chunk -336 0
+End Chunk
+Chunk -352 16
+End Chunk
+Chunk -336 16
+End Chunk
+Chunk -320 0
+End Chunk
+Chunk -304 0
+End Chunk
+Chunk -320 16
+End Chunk
+Chunk -304 16
+End Chunk
+Chunk -352 32
+End Chunk
+Chunk -336 32
+End Chunk
+Chunk -352 48
+End Chunk
+Chunk -336 48
+End Chunk
+Chunk -320 32
+End Chunk
+Chunk -304 32
+End Chunk
+Chunk -320 48
+End Chunk
+Chunk -304 48
+End Chunk
+Chunk -288 0
+End Chunk
+Chunk -272 0
+End Chunk
+Chunk -288 16
+End Chunk
+Chunk -272 16
+End Chunk
+Chunk -256 0
+End Chunk
+Chunk -240 0
+End Chunk
+Chunk -256 16
+End Chunk
+Chunk -240 16
+End Chunk
+Chunk -288 32
+End Chunk
+Chunk -272 32
+End Chunk
+Chunk -288 48
+End Chunk
+Chunk -272 48
+End Chunk
+Chunk -256 32
+End Chunk
+Chunk -240 32
+End Chunk
+Chunk -256 48
+End Chunk
+Chunk -240 48
+End Chunk
+Chunk -352 64
+End Chunk
+Chunk -336 64
+End Chunk
+Chunk -352 80
+End Chunk
+Chunk -336 80
+End Chunk
+Chunk -320 64
+End Chunk
+Chunk -304 64
+End Chunk
+Chunk -320 80
+End Chunk
+Chunk -304 80
+End Chunk
+Chunk -352 96
+End Chunk
+Chunk -336 96
+End Chunk
+Chunk -352 112
+End Chunk
+Chunk -336 112
+End Chunk
+Chunk -320 96
+End Chunk
+Chunk -304 96
+End Chunk
+Chunk -320 112
+End Chunk
+Chunk -304 112
+End Chunk
+Chunk -288 64
+End Chunk
+Chunk -272 64
+End Chunk
+Chunk -288 80
+End Chunk
+Chunk -272 80
+End Chunk
+Chunk -256 64
+End Chunk
+Chunk -240 64
+End Chunk
+Chunk -256 80
+End Chunk
+Chunk -240 80
+End Chunk
+Chunk -288 96
+End Chunk
+Chunk -272 96
+End Chunk
+Chunk -288 112
+End Chunk
+Chunk -272 112
+End Chunk
+Chunk -256 96
+End Chunk
+Chunk -240 96
+End Chunk
+Chunk -256 112
+End Chunk
+Chunk -240 112
+End Chunk
+Chunk -480 128
+End Chunk
+Chunk -464 128
+End Chunk
+Chunk -480 144
+End Chunk
+Chunk -464 144
+End Chunk
+Chunk -448 128
+End Chunk
+Chunk -432 128
+End Chunk
+Chunk -448 144
+End Chunk
+Chunk -432 144
+End Chunk
+Chunk -480 160
+End Chunk
+Chunk -464 160
+End Chunk
+Chunk -480 176
+End Chunk
+Chunk -464 176
+End Chunk
+Chunk -448 160
+End Chunk
+Chunk -432 160
+End Chunk
+Chunk -448 176
+End Chunk
+Chunk -432 176
+End Chunk
+Chunk -416 128
+End Chunk
+Chunk -400 128
+End Chunk
+Chunk -416 144
+End Chunk
+Chunk -400 144
+End Chunk
+Chunk -384 128
+End Chunk
+Chunk -368 128
+End Chunk
+Chunk -384 144
+End Chunk
+Chunk -368 144
+End Chunk
+Chunk -416 160
+End Chunk
+Chunk -400 160
+End Chunk
+Chunk -416 176
+End Chunk
+Chunk -400 176
+End Chunk
+Chunk -384 160
+End Chunk
+Chunk -368 160
+End Chunk
+Chunk -384 176
+End Chunk
+Chunk -368 176
+End Chunk
+Chunk -480 192
+End Chunk
+Chunk -464 192
+End Chunk
+Chunk -480 208
+End Chunk
+Chunk -464 208
+End Chunk
+Chunk -448 192
+End Chunk
+Chunk -432 192
+End Chunk
+Chunk -448 208
+End Chunk
+Chunk -432 208
+End Chunk
+Chunk -480 224
+End Chunk
+Chunk -464 224
+End Chunk
+Chunk -480 240
+End Chunk
+Chunk -464 240
+End Chunk
+Chunk -448 224
+End Chunk
+Chunk -432 224
+End Chunk
+Chunk -448 240
+End Chunk
+Chunk -432 240
+End Chunk
+Chunk -416 192
+End Chunk
+Chunk -400 192
+End Chunk
+Chunk -416 208
+End Chunk
+Chunk -400 208
+End Chunk
+Chunk -384 192
+End Chunk
+Chunk -368 192
+End Chunk
+Chunk -384 208
+End Chunk
+Chunk -368 208
+End Chunk
+Chunk -416 224
+End Chunk
+Chunk -400 224
+End Chunk
+Chunk -416 240
+End Chunk
+Chunk -400 240
+End Chunk
+Chunk -384 224
+End Chunk
+Chunk -368 224
+End Chunk
+Chunk -384 240
+End Chunk
+Chunk -368 240
+End Chunk
+Chunk -352 128
+End Chunk
+Chunk -336 128
+End Chunk
+Chunk -352 144
+End Chunk
+Chunk -336 144
+End Chunk
+Chunk -320 128
+End Chunk
+Chunk -304 128
+End Chunk
+Chunk -320 144
+End Chunk
+Chunk -304 144
+End Chunk
+Chunk -352 160
+End Chunk
+Chunk -336 160
+End Chunk
+Chunk -352 176
+End Chunk
+Chunk -336 176
+End Chunk
+Chunk -320 160
+End Chunk
+Chunk -304 160
+End Chunk
+Chunk -320 176
+End Chunk
+Chunk -304 176
+End Chunk
+Chunk -288 128
+End Chunk
+Chunk -272 128
+End Chunk
+Chunk -288 144
+End Chunk
+Chunk -272 144
+End Chunk
+Chunk -256 128
+End Chunk
+Chunk -240 128
+End Chunk
+Chunk -256 144
+End Chunk
+Chunk -240 144
+End Chunk
+Chunk -288 160
+End Chunk
+Chunk -272 160
+End Chunk
+Chunk -288 176
+End Chunk
+Chunk -272 176
+End Chunk
+Chunk -256 160
+End Chunk
+Chunk -240 160
+End Chunk
+Chunk -256 176
+End Chunk
+Chunk -240 176
+End Chunk
+Chunk -352 192
+End Chunk
+Chunk -336 192
+End Chunk
+Chunk -352 208
+End Chunk
+Chunk -336 208
+End Chunk
+Chunk -320 192
+End Chunk
+Chunk -304 192
+End Chunk
+Chunk -320 208
+End Chunk
+Chunk -304 208
+End Chunk
+Chunk -352 224
+End Chunk
+Chunk -336 224
+End Chunk
+Chunk -352 240
+End Chunk
+Chunk -336 240
+End Chunk
+Chunk -320 224
+End Chunk
+Chunk -304 224
+End Chunk
+Chunk -320 240
+End Chunk
+Chunk -304 240
+End Chunk
+Chunk -288 192
+End Chunk
+Chunk -272 192
+End Chunk
+Chunk -288 208
+End Chunk
+Chunk -272 208
+End Chunk
+Chunk -256 192
+End Chunk
+Chunk -240 192
+End Chunk
+Chunk -256 208
+End Chunk
+Chunk -240 208
+End Chunk
+Chunk -288 224
+End Chunk
+Chunk -272 224
+End Chunk
+Chunk -288 240
+End Chunk
+Chunk -272 240
+End Chunk
+Chunk -256 224
+End Chunk
+Chunk -240 224
+End Chunk
+Chunk -256 240
+End Chunk
+Chunk -240 240
+End Chunk
+Chunk -224 -240
+End Chunk
+Chunk -208 -240
+End Chunk
+Chunk -192 -240
+End Chunk
+Chunk -176 -240
+End Chunk
+Chunk -224 -224
+End Chunk
+Chunk -208 -224
+End Chunk
+Chunk -224 -208
+End Chunk
+Chunk -208 -208
+End Chunk
+Chunk -192 -224
+End Chunk
+Chunk -176 -224
+End Chunk
+Chunk -192 -208
+End Chunk
+Chunk -176 -208
+End Chunk
+Chunk -160 -240
+End Chunk
+Chunk -144 -240
+End Chunk
+Chunk -128 -240
+End Chunk
+Chunk -112 -240
+End Chunk
+Chunk -160 -224
+End Chunk
+Chunk -144 -224
+End Chunk
+Chunk -160 -208
+End Chunk
+Chunk -144 -208
+End Chunk
+Chunk -128 -224
+End Chunk
+Chunk -112 -224
+End Chunk
+Chunk -128 -208
+End Chunk
+Chunk -112 -208
+End Chunk
+Chunk -224 -192
+End Chunk
+Chunk -208 -192
+End Chunk
+Chunk -224 -176
+End Chunk
+Chunk -208 -176
+End Chunk
+Chunk -192 -192
+End Chunk
+Chunk -176 -192
+End Chunk
+Chunk -192 -176
+End Chunk
+Chunk -176 -176
+End Chunk
+Chunk -224 -160
+End Chunk
+Chunk -208 -160
+End Chunk
+Chunk -224 -144
+End Chunk
+Chunk -208 -144
+End Chunk
+Chunk -192 -160
+End Chunk
+Chunk -176 -160
+End Chunk
+Chunk -192 -144
+End Chunk
+Chunk -176 -144
+End Chunk
+Chunk -160 -192
+End Chunk
+Chunk -144 -192
+End Chunk
+Chunk -160 -176
+End Chunk
+Chunk -144 -176
+End Chunk
+Chunk -128 -192
+End Chunk
+Chunk -112 -192
+End Chunk
+Chunk -128 -176
+End Chunk
+Chunk -112 -176
+End Chunk
+Chunk -160 -160
+End Chunk
+Chunk -144 -160
+End Chunk
+Chunk -160 -144
+End Chunk
+Chunk -144 -144
+End Chunk
+Chunk -128 -160
+End Chunk
+Chunk -112 -160
+End Chunk
+Chunk -128 -144
+End Chunk
+Chunk -112 -144
+End Chunk
+Chunk -96 -240
+End Chunk
+Chunk -80 -240
+End Chunk
+Chunk -64 -240
+End Chunk
+Chunk -48 -240
+End Chunk
+Chunk -96 -224
+End Chunk
+Chunk -80 -224
+End Chunk
+Chunk -96 -208
+End Chunk
+Chunk -80 -208
+End Chunk
+Chunk -64 -224
+End Chunk
+Chunk -48 -224
+End Chunk
+Chunk -64 -208
+End Chunk
+Chunk -48 -208
+End Chunk
+Chunk -32 -240
+End Chunk
+Chunk -16 -240
+End Chunk
+Chunk 0 -240
+End Chunk
+Chunk 16 -240
+End Chunk
+Chunk -32 -224
+End Chunk
+Chunk -16 -224
+End Chunk
+Chunk -32 -208
+End Chunk
+Chunk -16 -208
+End Chunk
+Chunk 0 -224
+End Chunk
+Chunk 16 -224
+End Chunk
+Chunk 0 -208
+End Chunk
+Chunk 16 -208
+End Chunk
+Chunk -96 -192
+End Chunk
+Chunk -80 -192
+End Chunk
+Chunk -96 -176
+End Chunk
+Chunk -80 -176
+End Chunk
+Chunk -64 -192
+End Chunk
+Chunk -48 -192
+End Chunk
+Chunk -64 -176
+End Chunk
+Chunk -48 -176
+End Chunk
+Chunk -96 -160
+End Chunk
+Chunk -80 -160
+End Chunk
+Chunk -96 -144
+End Chunk
+Chunk -80 -144
+End Chunk
+Chunk -64 -160
+End Chunk
+Chunk -48 -160
+End Chunk
+Chunk -64 -144
+End Chunk
+Chunk -48 -144
+End Chunk
+Chunk -32 -192
+End Chunk
+Chunk -16 -192
+End Chunk
+Chunk -32 -176
+End Chunk
+Chunk -16 -176
+End Chunk
+Chunk 0 -192
+End Chunk
+Chunk 16 -192
+End Chunk
+Chunk 0 -176
+End Chunk
+Chunk 16 -176
+End Chunk
+Chunk -32 -160
+End Chunk
+Chunk -16 -160
+End Chunk
+Chunk -32 -144
+End Chunk
+Chunk -16 -144
+End Chunk
+Chunk 0 -160
+End Chunk
+Chunk 16 -160
+End Chunk
+Chunk 0 -144
+End Chunk
+Chunk 16 -144
+End Chunk
+Chunk -224 -128
+End Chunk
+Chunk -208 -128
+End Chunk
+Chunk -224 -112
+End Chunk
+Chunk -208 -112
+End Chunk
+Chunk -192 -128
+End Chunk
+Chunk -176 -128
+End Chunk
+Chunk -192 -112
+End Chunk
+Chunk -176 -112
+End Chunk
+Chunk -224 -96
+End Chunk
+Chunk -208 -96
+End Chunk
+Chunk -224 -80
+End Chunk
+Chunk -208 -80
+End Chunk
+Chunk -192 -96
+End Chunk
+Chunk -176 -96
+End Chunk
+Chunk -192 -80
+End Chunk
+Chunk -176 -80
+End Chunk
+Chunk -160 -128
+End Chunk
+Chunk -144 -128
+End Chunk
+Chunk -160 -112
+End Chunk
+Chunk -144 -112
+End Chunk
+Chunk -128 -128
+End Chunk
+Chunk -112 -128
+End Chunk
+Chunk -128 -112
+End Chunk
+Chunk -112 -112
+End Chunk
+Chunk -160 -96
+End Chunk
+Chunk -144 -96
+End Chunk
+Chunk -160 -80
+End Chunk
+Chunk -144 -80
+End Chunk
+Chunk -128 -96
+End Chunk
+Chunk -112 -96
+End Chunk
+Chunk -128 -80
+End Chunk
+Chunk -112 -80
+End Chunk
+Chunk -224 -64
+End Chunk
+Chunk -208 -64
+End Chunk
+Chunk -224 -48
+End Chunk
+Chunk -208 -48
+End Chunk
+Chunk -192 -64
+End Chunk
+Chunk -176 -64
+End Chunk
+Chunk -192 -48
+End Chunk
+Chunk -176 -48
+End Chunk
+Chunk -224 -32
+End Chunk
+Chunk -208 -32
+End Chunk
+Chunk -224 -16
+End Chunk
+Chunk -208 -16
+End Chunk
+Chunk -192 -32
+End Chunk
+Chunk -176 -32
+End Chunk
+Chunk -192 -16
+End Chunk
+Chunk -176 -16
+End Chunk
+Chunk -160 -64
+End Chunk
+Chunk -144 -64
+End Chunk
+Chunk -160 -48
+End Chunk
+Chunk -144 -48
+End Chunk
+Chunk -128 -64
+End Chunk
+Chunk -112 -64
+End Chunk
+Chunk -128 -48
+End Chunk
+Chunk -112 -48
+End Chunk
+Chunk -160 -32
+End Chunk
+Chunk -144 -32
+End Chunk
+Chunk -160 -16
+End Chunk
+Chunk -144 -16
+End Chunk
+Chunk -128 -32
+End Chunk
+Chunk -112 -32
+End Chunk
+Chunk -128 -16
+End Chunk
+Chunk -112 -16
+End Chunk
+Chunk -96 -128
+End Chunk
+Chunk -80 -128
+End Chunk
+Chunk -96 -112
+End Chunk
+Chunk -80 -112
+End Chunk
+Chunk -64 -128
+End Chunk
+Chunk -48 -128
+End Chunk
+Chunk -64 -112
+End Chunk
+Chunk -48 -112
+End Chunk
+Chunk -96 -96
+End Chunk
+Chunk -80 -96
+End Chunk
+Chunk -96 -80
+End Chunk
+Chunk -80 -80
+End Chunk
+Chunk -64 -96
+End Chunk
+Chunk -48 -96
+End Chunk
+Chunk -64 -80
+Edge
+StartJoin -51.000000 -65.000000
+EndJoin -39.000000 -65.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin -51.000000 -65.000000
+EndJoin -51.000000 -63.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk -48 -80
+Edge
+StartJoin -39.000000 -65.000000
+EndJoin -39.000000 -63.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk -32 -128
+End Chunk
+Chunk -16 -128
+End Chunk
+Chunk -32 -112
+End Chunk
+Chunk -16 -112
+End Chunk
+Chunk 0 -128
+End Chunk
+Chunk 16 -128
+End Chunk
+Chunk 0 -112
+End Chunk
+Chunk 16 -112
+End Chunk
+Chunk -32 -96
+End Chunk
+Chunk -16 -96
+End Chunk
+Chunk -32 -80
+End Chunk
+Chunk -16 -80
+End Chunk
+Chunk 0 -96
+End Chunk
+Chunk 16 -96
+End Chunk
+Chunk 0 -80
+End Chunk
+Chunk 16 -80
+End Chunk
+Chunk -96 -64
+End Chunk
+Chunk -80 -64
+End Chunk
+Chunk -96 -48
+End Chunk
+Chunk -80 -48
+End Chunk
+Chunk -64 -64
+Data AAAAAAAAAAAAAAAAAABDYQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVGgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABUaAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAV2gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABkZQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Edge
+StartJoin -51.000000 -63.000000
+EndJoin -39.000000 -63.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk -48 -64
+Data bnZhcyBzaXplAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGUgY2FudmFzIHNpemUgaXMAAAAAAAAAAAAAAAAAAAAAZSBjdXJyZW50IGNvb3JkaQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGVuIHlvdXIgZG9jdW1lbnQAAAAAAAAAAAAAAAAAAAAAcGljdHMgeW91ciBkb2N1bQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk -64 -48
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEdyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABZbwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEJ5AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeW8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEthAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Edge
+StartJoin -51.000000 -47.000000
+EndJoin -51.000000 -45.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin -51.000000 -47.000000
+EndJoin -46.000000 -47.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin -51.000000 -45.000000
+EndJoin -46.000000 -45.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk -48 -48
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABpZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAdSBjYW4gY2hhbmdlIHRoZQAAAAAAAAAAAAAAAAAAAAAgcHJlc3NpbmcgdGhlIGdyAAAAAAAAAAAAAAAAAAAAAHUgY2FuIHR1cm4gb24gYW4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABybyBHcmFwaABhbHNvIHN1AAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Edge
+StartJoin -46.000000 -47.000000
+EndJoin -46.000000 -45.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk -96 -32
+End Chunk
+Chunk -80 -32
+End Chunk
+Chunk -96 -16
+End Chunk
+Chunk -80 -16
+End Chunk
+Chunk -64 -32
+Data AAAAAAAAAAAAAAAAAABHcgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAU2UAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABTeQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVGgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABTZQ
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Edge
+StartJoin -51.000000 -24.000000
+EndJoin -43.000000 -24.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin -43.000000 -22.000000
+EndJoin -51.000000 -22.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin -51.000000 -22.000000
+EndJoin -51.000000 -24.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk -48 -32
+Data aWRzIGNhbiBiZQBleHBvcgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGUgc2VwYXJhdGUgaGVscCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAbWJvbHMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGVyZSBhcmUgNTAgU3ltYm8AAAAAAAAAAAAAAAAAAAAAZSBzZXBhcmF0ZSBoZWxwIA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Edge
+StartJoin -43.000000 -24.000000
+EndJoin -43.000000 -22.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk -64 -16
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAARXgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEthAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAU2UAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFByAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Edge
+StartJoin -51.000000 -13.000000
+EndJoin -44.000000 -13.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin -44.000000 -11.000000
+EndJoin -51.000000 -11.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin -51.000000 -11.000000
+EndJoin -51.000000 -13.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin -51.000000 -3.000000
+EndJoin -42.000000 -3.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin -51.000000 -3.000000
+EndJoin -51.000000 -1.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin -51.000000 -1.000000
+EndJoin -42.000000 -1.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk -48 -16
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHBvcnQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABybyBHcmFwaCBhbGxvd3MgAAAAAAAAAAAAAAAAAAAAAGUgc2VwYXJhdGUgaGVscCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABpbnRpbmcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Edge
+StartJoin -44.000000 -13.000000
+EndJoin -44.000000 -11.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin -42.000000 -3.000000
+EndJoin -42.000000 -1.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk -32 -64
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACB2aXJ0dWFsbHkgaW5maW4AAAAAAAAAAAAAAAAAAAAAbmF0ZXMgYXJlIGRpc3BsYQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACBjb250YWlucyBhbnkga2kAAAAAAAAAAAAAAAAAAAAAZW50IGJvdW5kcy4gVGhpcwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk -16 -64
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGl0ZS4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeWVkIGluIHRoZSB0b29scwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAG5kIG9mIGRyYXdpbmcsIGEAAAAAAAAAAAAAAAAAAAAAIGJvdW5kYXJ5IHdpbGwgYQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk -32 -48
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIHR5cGUgb2YgdGhlAGdyaQAAAAAAAAAAAAAAAAAAAABpZCBzeW1ib2wAKEcpIGluAAAAAAAAAAAAAAAAAAAAAGQgb2ZmIHRoZSBncmlkIGwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABwcG9ydHMgaXNvbWV0cmljAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk -16 -48
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAZCBpbiB0aGUgQ2FudmFzIAAAAAAAAAAAAAAAAAAAAAAgdGhlIHRvb2xzIHBhbGV0AAAAAAAAAAAAAAAAAAAAAGluZXMuAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgZ3JpZHMuAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 0 -64
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIHdpbmRvdwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACBmYWludCBvcmFuZ2UAY28AAAAAAAAAAAAAAAAAAAAAZGFwdCBhdXRvbWF0aWNhbAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 16 -64
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAU2Nyb2xsaQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFlvdSBjYW4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGxvcgAAAAAAAAAAAAAAAAAAAAAAAAAAAABZb3UgY2FubHkuAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAASGFuZCB0bw
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Edge
+StartJoin 24.000000 -62.000000
+EndJoin 34.000000 -62.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin 24.000000 -62.000000
+EndJoin 24.000000 -60.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin 24.000000 -60.000000
+EndJoin 34.000000 -60.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin 24.000000 -50.000000
+EndJoin 34.000000 -50.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin 24.000000 -50.000000
+EndJoin 24.000000 -48.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk 0 -48
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAbWVudS4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB0ZSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 16 -48
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVXNlIHRoZQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFlvdSBjYW4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAbGlrZSBkcgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFpvb20AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Edge
+StartJoin 24.000000 -48.000000
+EndJoin 34.000000 -48.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin 24.000000 -36.000000
+EndJoin 29.000000 -36.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin 24.000000 -36.000000
+EndJoin 24.000000 -34.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin 29.000000 -36.000000
+EndJoin 29.000000 -34.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin 24.000000 -34.000000
+EndJoin 29.000000 -34.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk -32 -32
+Data dGVkLgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGRvY3VtZW50IGZvciB0aGUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGxzIHBlciBkb2N1bWVudCAAAAAAAAAAAAAAAAAAAAAAZmlsZS4AAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk -16 -32
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACBkaWZmZXJlbnQgZ3JpZCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHdoaWNoIGNhbiBiZSBjdXMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk -32 -16
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABleHBvcnRpbmcgeW91ciBkAAAAAAAAAAAAAAAAAAAAAGZpbGUuAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk -16 -16
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAByYXdpbmcgdG8gc2V2ZXJhAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 0 -32
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHR5cGVzLgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHRvbSBkZXNpZ25lZC4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 16 -32
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFVzZSB0aGUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAdG8gem9vbQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFlvdSBjYW4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQ3V0LCBDbwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Edge
+StartJoin 24.000000 -21.000000
+EndJoin 79.000000 -21.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin 24.000000 -21.000000
+EndJoin 24.000000 -19.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin 24.000000 -19.000000
+EndJoin 79.000000 -19.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk 0 -16
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABsIGZvcm1hdHMuAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 16 -16
+Data AAAAAAAAAAAAWW91IGNhbgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABZb3UgY2FuAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVGhlIHBhcwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABtb3VzZSBsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFByZWZlcmUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Edge
+StartJoin 24.000000 -4.000000
+EndJoin 36.000000 -4.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin 24.000000 -4.000000
+EndJoin 24.000000 -2.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin 24.000000 -2.000000
+EndJoin 36.000000 -2.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk 32 -240
+End Chunk
+Chunk 48 -240
+End Chunk
+Chunk 64 -240
+End Chunk
+Chunk 80 -240
+End Chunk
+Chunk 32 -224
+End Chunk
+Chunk 48 -224
+End Chunk
+Chunk 32 -208
+End Chunk
+Chunk 48 -208
+End Chunk
+Chunk 64 -224
+End Chunk
+Chunk 80 -224
+End Chunk
+Chunk 64 -208
+End Chunk
+Chunk 80 -208
+End Chunk
+Chunk 96 -240
+End Chunk
+Chunk 112 -240
+End Chunk
+Chunk 128 -240
+End Chunk
+Chunk 144 -240
+End Chunk
+Chunk 96 -224
+End Chunk
+Chunk 112 -224
+End Chunk
+Chunk 96 -208
+End Chunk
+Chunk 112 -208
+End Chunk
+Chunk 128 -224
+End Chunk
+Chunk 144 -224
+End Chunk
+Chunk 128 -208
+End Chunk
+Chunk 144 -208
+End Chunk
+Chunk 32 -192
+End Chunk
+Chunk 48 -192
+End Chunk
+Chunk 32 -176
+End Chunk
+Chunk 48 -176
+End Chunk
+Chunk 64 -192
+End Chunk
+Chunk 80 -192
+End Chunk
+Chunk 64 -176
+End Chunk
+Chunk 80 -176
+End Chunk
+Chunk 32 -160
+End Chunk
+Chunk 48 -160
+End Chunk
+Chunk 32 -144
+End Chunk
+Chunk 48 -144
+End Chunk
+Chunk 64 -160
+End Chunk
+Chunk 80 -160
+End Chunk
+Chunk 64 -144
+End Chunk
+Chunk 80 -144
+End Chunk
+Chunk 96 -192
+End Chunk
+Chunk 112 -192
+End Chunk
+Chunk 96 -176
+End Chunk
+Chunk 112 -176
+End Chunk
+Chunk 128 -192
+End Chunk
+Chunk 144 -192
+End Chunk
+Chunk 128 -176
+End Chunk
+Chunk 144 -176
+End Chunk
+Chunk 96 -160
+End Chunk
+Chunk 112 -160
+End Chunk
+Chunk 96 -144
+End Chunk
+Chunk 112 -144
+End Chunk
+Chunk 128 -160
+End Chunk
+Chunk 144 -160
+End Chunk
+Chunk 128 -144
+End Chunk
+Chunk 144 -144
+End Chunk
+Chunk 160 -240
+End Chunk
+Chunk 176 -240
+End Chunk
+Chunk 192 -240
+End Chunk
+Chunk 208 -240
+End Chunk
+Chunk 160 -224
+End Chunk
+Chunk 176 -224
+End Chunk
+Chunk 160 -208
+End Chunk
+Chunk 176 -208
+End Chunk
+Chunk 192 -224
+End Chunk
+Chunk 208 -224
+End Chunk
+Chunk 192 -208
+End Chunk
+Chunk 208 -208
+End Chunk
+Chunk 224 -240
+End Chunk
+Chunk 240 -240
+End Chunk
+Chunk 224 -224
+End Chunk
+Chunk 240 -224
+End Chunk
+Chunk 224 -208
+End Chunk
+Chunk 240 -208
+End Chunk
+Chunk 160 -192
+End Chunk
+Chunk 176 -192
+End Chunk
+Chunk 160 -176
+End Chunk
+Chunk 176 -176
+End Chunk
+Chunk 192 -192
+End Chunk
+Chunk 208 -192
+End Chunk
+Chunk 192 -176
+End Chunk
+Chunk 208 -176
+End Chunk
+Chunk 160 -160
+End Chunk
+Chunk 176 -160
+End Chunk
+Chunk 160 -144
+End Chunk
+Chunk 176 -144
+End Chunk
+Chunk 192 -160
+End Chunk
+Chunk 208 -160
+End Chunk
+Chunk 192 -144
+End Chunk
+Chunk 208 -144
+End Chunk
+Chunk 224 -192
+End Chunk
+Chunk 240 -192
+End Chunk
+Chunk 224 -176
+End Chunk
+Chunk 240 -176
+End Chunk
+Chunk 224 -160
+End Chunk
+Chunk 240 -160
+End Chunk
+Chunk 224 -144
+End Chunk
+Chunk 240 -144
+End Chunk
+Chunk 32 -128
+End Chunk
+Chunk 48 -128
+End Chunk
+Chunk 32 -112
+End Chunk
+Chunk 48 -112
+End Chunk
+Chunk 64 -128
+End Chunk
+Chunk 80 -128
+End Chunk
+Chunk 64 -112
+End Chunk
+Chunk 80 -112
+End Chunk
+Chunk 32 -96
+End Chunk
+Chunk 48 -96
+End Chunk
+Chunk 32 -80
+End Chunk
+Chunk 48 -80
+End Chunk
+Chunk 64 -96
+End Chunk
+Chunk 80 -96
+End Chunk
+Chunk 64 -80
+End Chunk
+Chunk 80 -80
+End Chunk
+Chunk 96 -128
+End Chunk
+Chunk 112 -128
+End Chunk
+Chunk 96 -112
+End Chunk
+Chunk 112 -112
+End Chunk
+Chunk 128 -128
+End Chunk
+Chunk 144 -128
+End Chunk
+Chunk 128 -112
+End Chunk
+Chunk 144 -112
+End Chunk
+Chunk 96 -96
+End Chunk
+Chunk 112 -96
+End Chunk
+Chunk 96 -80
+End Chunk
+Chunk 112 -80
+End Chunk
+Chunk 128 -96
+End Chunk
+Chunk 144 -96
+End Chunk
+Chunk 128 -80
+End Chunk
+Chunk 144 -80
+End Chunk
+Chunk 32 -64
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAbmcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACB1c2UgeW91ciBtb3VzZSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgY2hhbmdlIHRoZSBzY3JvAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAb2wAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Edge
+StartJoin 34.000000 -62.000000
+EndJoin 34.000000 -60.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin 34.000000 -50.000000
+EndJoin 34.000000 -48.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk 48 -64
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAG9yIHRyYWNrcGFkIHRvIHMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABsbCBkaXJlY3Rpb24gaW4gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 32 -48
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIGhhbmQgdG9vbCB0byBtbwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACBldmVuIHVzZSBTUEFDRSAAAAAAAAAAAAAAAAAAAAAAYWdnaW5nIGNvbnRlbnQgbwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 48 -48
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAdmUgdGhlIGNhbnZhcy4gSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHdoaWxlIHBlcmZvcm1pbmcAAAAAAAAAAAAAAAAAAAAAciBkcmF3aW5nIGxpbmVzLgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 64 -64
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGNyb2xsIGluIGFueSBkaXIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB0aGUgcHJlZmVyZW5jZXMuAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 80 -64
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGVjdGlvbi4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 64 -48
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAaW50OiBQcmVzcyBTUEFDRQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACBhbm90aGVyAGFjdGlvbiwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 80 -48
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 32 -32
+Data AAAAAAAAAAAAAAAAAAAAACBtZW51IGNvbW1hbmQgb3IAAAAAAAAAAAAAAAAAAAAAIGluIGFuZCBvdXQuAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACBjaGFuZ2UgdGhlIHNjcm8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcHksIFBhc3RlLCBVbmRvLAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 48 -32
+Data AAAAAAAAAAAAAAAAAAAAACBzY3JvbGwgd2l0aCB0aGUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGxsIGRpcmVjdGlvbiBpbiAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIFJlZG8sIFNlbGVjdCBBbAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 32 -16
+Data IHVzZSB0aGUgc3RhbmRhcgAAAAAAAAAAAAAAAAAAAAAgYWxzbyBwYXN0ZSBhbnkgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAdGVkIGNvbnRlbnRzIHdpbAAAAAAAAAAAAAAAAAAAAABvY2F0aW9uLm0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAG5jZXMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Edge
+StartJoin 36.000000 -4.000000
+EndJoin 36.000000 -2.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk 48 -16
+Data ZCBlZGl0aW5nIGNvbW1hbgAAAAAAAAAAAAAAAAAAAABwbGFpbiB0ZXh0IGZyb20gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAbCBhcHBlYXIgY2VudGVyZQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 64 -32
+Data AAAAAAAAAAAAAAAAAAAAACBPUFRJT04Aa2V5AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHRoZSBwcmVmZXJlbmNlcy4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAbCwgRGVzZWxlY3QgQWxsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Edge
+StartJoin 79.000000 -21.000000
+EndJoin 79.000000 -19.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk 80 -32
+End Chunk
+Chunk 64 -16
+Data ZHMgaW4gR3JhcGggUGFwZQAAAAAAAAAAAAAAAAAAAABvdGhlciBhcHBsaWNhdGlvAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAZCBhdCB5b3VyIGN1cnJlbgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 80 -16
+Data ci4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABucy4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 96 -64
+End Chunk
+Chunk 112 -64
+End Chunk
+Chunk 96 -48
+End Chunk
+Chunk 112 -48
+End Chunk
+Chunk 128 -64
+End Chunk
+Chunk 144 -64
+End Chunk
+Chunk 128 -48
+End Chunk
+Chunk 144 -48
+End Chunk
+Chunk 96 -32
+End Chunk
+Chunk 112 -32
+End Chunk
+Chunk 96 -16
+End Chunk
+Chunk 112 -16
+End Chunk
+Chunk 128 -32
+End Chunk
+Chunk 144 -32
+End Chunk
+Chunk 128 -16
+End Chunk
+Chunk 144 -16
+End Chunk
+Chunk 160 -128
+End Chunk
+Chunk 176 -128
+End Chunk
+Chunk 160 -112
+End Chunk
+Chunk 176 -112
+End Chunk
+Chunk 192 -128
+End Chunk
+Chunk 208 -128
+End Chunk
+Chunk 192 -112
+End Chunk
+Chunk 208 -112
+End Chunk
+Chunk 160 -96
+End Chunk
+Chunk 176 -96
+End Chunk
+Chunk 160 -80
+End Chunk
+Chunk 176 -80
+End Chunk
+Chunk 192 -96
+End Chunk
+Chunk 208 -96
+End Chunk
+Chunk 192 -80
+End Chunk
+Chunk 208 -80
+End Chunk
+Chunk 224 -128
+End Chunk
+Chunk 240 -128
+End Chunk
+Chunk 224 -112
+End Chunk
+Chunk 240 -112
+End Chunk
+Chunk 224 -96
+End Chunk
+Chunk 240 -96
+End Chunk
+Chunk 224 -80
+End Chunk
+Chunk 240 -80
+End Chunk
+Chunk 160 -64
+End Chunk
+Chunk 176 -64
+End Chunk
+Chunk 160 -48
+End Chunk
+Chunk 176 -48
+End Chunk
+Chunk 192 -64
+End Chunk
+Chunk 208 -64
+End Chunk
+Chunk 192 -48
+End Chunk
+Chunk 208 -48
+End Chunk
+Chunk 160 -32
+End Chunk
+Chunk 176 -32
+End Chunk
+Chunk 160 -16
+End Chunk
+Chunk 176 -16
+End Chunk
+Chunk 192 -32
+End Chunk
+Chunk 208 -32
+End Chunk
+Chunk 192 -16
+End Chunk
+Chunk 208 -16
+End Chunk
+Chunk 224 -64
+End Chunk
+Chunk 240 -64
+End Chunk
+Chunk 224 -48
+End Chunk
+Chunk 240 -48
+End Chunk
+Chunk 224 -32
+End Chunk
+Chunk 240 -32
+End Chunk
+Chunk 224 -16
+End Chunk
+Chunk 240 -16
+End Chunk
+Chunk -224 0
+End Chunk
+Chunk -208 0
+End Chunk
+Chunk -224 16
+End Chunk
+Chunk -208 16
+End Chunk
+Chunk -192 0
+End Chunk
+Chunk -176 0
+End Chunk
+Chunk -192 16
+End Chunk
+Chunk -176 16
+End Chunk
+Chunk -224 32
+End Chunk
+Chunk -208 32
+End Chunk
+Chunk -224 48
+End Chunk
+Chunk -208 48
+End Chunk
+Chunk -192 32
+End Chunk
+Chunk -176 32
+End Chunk
+Chunk -192 48
+End Chunk
+Chunk -176 48
+End Chunk
+Chunk -160 0
+End Chunk
+Chunk -144 0
+End Chunk
+Chunk -160 16
+End Chunk
+Chunk -144 16
+End Chunk
+Chunk -128 0
+End Chunk
+Chunk -112 0
+End Chunk
+Chunk -128 16
+End Chunk
+Chunk -112 16
+End Chunk
+Chunk -160 32
+End Chunk
+Chunk -144 32
+End Chunk
+Chunk -160 48
+End Chunk
+Chunk -144 48
+End Chunk
+Chunk -128 32
+End Chunk
+Chunk -112 32
+End Chunk
+Chunk -128 48
+End Chunk
+Chunk -112 48
+End Chunk
+Chunk -224 64
+End Chunk
+Chunk -208 64
+End Chunk
+Chunk -224 80
+End Chunk
+Chunk -208 80
+End Chunk
+Chunk -192 64
+End Chunk
+Chunk -176 64
+End Chunk
+Chunk -192 80
+End Chunk
+Chunk -176 80
+End Chunk
+Chunk -224 96
+End Chunk
+Chunk -208 96
+End Chunk
+Chunk -224 112
+End Chunk
+Chunk -208 112
+End Chunk
+Chunk -192 96
+End Chunk
+Chunk -176 96
+End Chunk
+Chunk -192 112
+End Chunk
+Chunk -176 112
+End Chunk
+Chunk -160 64
+End Chunk
+Chunk -144 64
+End Chunk
+Chunk -160 80
+End Chunk
+Chunk -144 80
+End Chunk
+Chunk -128 64
+End Chunk
+Chunk -112 64
+End Chunk
+Chunk -128 80
+End Chunk
+Chunk -112 80
+End Chunk
+Chunk -160 96
+End Chunk
+Chunk -144 96
+End Chunk
+Chunk -160 112
+End Chunk
+Chunk -144 112
+End Chunk
+Chunk -128 96
+End Chunk
+Chunk -112 96
+End Chunk
+Chunk -128 112
+End Chunk
+Chunk -112 112
+End Chunk
+Chunk -96 0
+End Chunk
+Chunk -80 0
+End Chunk
+Chunk -96 16
+End Chunk
+Chunk -80 16
+End Chunk
+Chunk -64 0
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFlvAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAARG8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABUaAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFNhAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABZbw
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Edge
+StartJoin -51.000000 10.000000
+EndJoin -44.000000 10.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin -51.000000 10.000000
+EndJoin -51.000000 12.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin -51.000000 12.000000
+EndJoin -44.000000 12.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk -48 0
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1IGNhbiBwcmludCBhbnkgAAAAAAAAAAAAAAAAAAAAAGluZyBzbyB3aWxsIGF1dG8AAAAAAAAAAAAAAAAAAAAAZSBncmlkIHdpbGwAbm90IAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB2aW5nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAdXIgZG9jdW1lbnQAaXMgcw
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Edge
+StartJoin -44.000000 10.000000
+EndJoin -44.000000 12.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk -64 16
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUGUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB5bwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFRoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAS2EAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk -48 16
+Data AAAAAAAAAAAAAAAAAAAAAG9wbGUgbm90IG93bmluZwAAAAAAAAAAAAAAAAAAAAAAdXIgZG9jdW1lbnRzIHVzaQAAAAAAAAAAAAAAAAAAAABleSBjYW4gbm90IGVkaXQgAAAAAAAAAAAAAAAAAAAAAHJvIEdyYXBoIGNhbiBhbHMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk -96 32
+End Chunk
+Chunk -80 32
+End Chunk
+Chunk -96 48
+End Chunk
+Chunk -80 48
+End Chunk
+Chunk -64 32
+End Chunk
+Chunk -48 32
+End Chunk
+Chunk -64 48
+End Chunk
+Chunk -48 48
+End Chunk
+Chunk -32 0
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABkb2N1bWVudCBvciBjcmVhAAAAAAAAAAAAAAAAAAAAAG1hdGljYWxseQBmaXQgdGgAAAAAAAAAAAAAAAAAAAAAYmUgcHJpbnRlZC4AVXNlIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYXZlZCBpbiBLYXJvLUdyYQ
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk -16 0
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB0ZSBhIFBERgBvZiBpdC4AAAAAAAAAAAAAAAAAAAAAAGUgY29udGVudCBvbiBhIHMAAAAAAAAAAAAAAAAAAAAARXhwb3J0IGZvcgB0aGF0LgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcGgtRG9jdW1lbnQtRm9ybQ
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk -32 16
+Data AAAAAAAAAAAAAAAAAAAAACJLYXJvIEdyYXBoIgBjYW4AAAAAAAAAAAAAAAAAAAAAbmcgdGhlIGZyZWUAIkthcgAAAAAAAAAAAAAAAAAAAAB0aGVtIHRob3VnaC4AAAAAAAAAAAAAAAAAAAAAAAAAAG8gb3BlbiB0aGUgb2xkZXIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk -16 16
+Data AAAAAAAAAAAAAAAAAAAAACB2aWV3LCBleHBvcnQgYW4AAAAAAAAAAAAAAAAAAAAAbyBHcmFwaCBWaWV3ZXIiIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACBIdWVzbGlwYXBpZXItRG8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 0 0
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGluZ2xlIHBhZ2UuAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYXQgKC5rYXJvKQAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 16 0
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFlvdSBjYW4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcHJlZmVyZQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABLZXlib2FyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWW91IGNhbgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABieSB0b2dnAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Edge
+StartJoin 24.000000 7.000000
+EndJoin 38.000000 7.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin 24.000000 7.000000
+EndJoin 24.000000 9.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+Edge
+StartJoin 24.000000 9.000000
+EndJoin 38.000000 9.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk 0 16
+Data AAAAAAAAAAAAAAAAAAAAAGQgcHJpbnQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYXBwbGljYXRpb24uAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGN1bWVudHMgKC5ocGQpAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 16 16
+Data AAAAAAAAAAAATW9yZSBpbgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEhpbnQ6IFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgV2hlbiBpbgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk -32 32
+End Chunk
+Chunk -16 32
+End Chunk
+Chunk -32 48
+End Chunk
+Chunk -16 48
+End Chunk
+Chunk 0 32
+End Chunk
+Chunk 16 32
+End Chunk
+Chunk 0 48
+End Chunk
+Chunk 16 48
+End Chunk
+Chunk -96 64
+End Chunk
+Chunk -80 64
+End Chunk
+Chunk -96 80
+End Chunk
+Chunk -80 80
+End Chunk
+Chunk -64 64
+End Chunk
+Chunk -48 64
+End Chunk
+Chunk -64 80
+End Chunk
+Chunk -48 80
+End Chunk
+Chunk -96 96
+End Chunk
+Chunk -80 96
+End Chunk
+Chunk -96 112
+End Chunk
+Chunk -80 112
+End Chunk
+Chunk -64 96
+End Chunk
+Chunk -48 96
+End Chunk
+Chunk -64 112
+End Chunk
+Chunk -48 112
+End Chunk
+Chunk -32 64
+End Chunk
+Chunk -16 64
+End Chunk
+Chunk -32 80
+End Chunk
+Chunk -16 80
+End Chunk
+Chunk 0 64
+End Chunk
+Chunk 16 64
+End Chunk
+Chunk 0 80
+End Chunk
+Chunk 16 80
+End Chunk
+Chunk -32 96
+End Chunk
+Chunk -16 96
+End Chunk
+Chunk -32 112
+End Chunk
+Chunk -16 112
+End Chunk
+Chunk 0 96
+End Chunk
+Chunk 16 96
+End Chunk
+Chunk 0 112
+End Chunk
+Chunk 16 112
+End Chunk
+Chunk -224 128
+End Chunk
+Chunk -208 128
+End Chunk
+Chunk -224 144
+End Chunk
+Chunk -208 144
+End Chunk
+Chunk -192 128
+End Chunk
+Chunk -176 128
+End Chunk
+Chunk -192 144
+End Chunk
+Chunk -176 144
+End Chunk
+Chunk -224 160
+End Chunk
+Chunk -208 160
+End Chunk
+Chunk -224 176
+End Chunk
+Chunk -208 176
+End Chunk
+Chunk -192 160
+End Chunk
+Chunk -176 160
+End Chunk
+Chunk -192 176
+End Chunk
+Chunk -176 176
+End Chunk
+Chunk -160 128
+End Chunk
+Chunk -144 128
+End Chunk
+Chunk -160 144
+End Chunk
+Chunk -144 144
+End Chunk
+Chunk -128 128
+End Chunk
+Chunk -112 128
+End Chunk
+Chunk -128 144
+End Chunk
+Chunk -112 144
+End Chunk
+Chunk -160 160
+End Chunk
+Chunk -144 160
+End Chunk
+Chunk -160 176
+End Chunk
+Chunk -144 176
+End Chunk
+Chunk -128 160
+End Chunk
+Chunk -112 160
+End Chunk
+Chunk -128 176
+End Chunk
+Chunk -112 176
+End Chunk
+Chunk -224 192
+End Chunk
+Chunk -208 192
+End Chunk
+Chunk -224 208
+End Chunk
+Chunk -208 208
+End Chunk
+Chunk -192 192
+End Chunk
+Chunk -176 192
+End Chunk
+Chunk -192 208
+End Chunk
+Chunk -176 208
+End Chunk
+Chunk -224 224
+End Chunk
+Chunk -208 224
+End Chunk
+Chunk -224 240
+End Chunk
+Chunk -208 240
+End Chunk
+Chunk -192 224
+End Chunk
+Chunk -176 224
+End Chunk
+Chunk -192 240
+End Chunk
+Chunk -176 240
+End Chunk
+Chunk -160 192
+End Chunk
+Chunk -144 192
+End Chunk
+Chunk -160 208
+End Chunk
+Chunk -144 208
+End Chunk
+Chunk -128 192
+End Chunk
+Chunk -112 192
+End Chunk
+Chunk -128 208
+End Chunk
+Chunk -112 208
+End Chunk
+Chunk -160 224
+End Chunk
+Chunk -144 224
+End Chunk
+Chunk -160 240
+End Chunk
+Chunk -144 240
+End Chunk
+Chunk -128 224
+End Chunk
+Chunk -112 224
+End Chunk
+Chunk -128 240
+End Chunk
+Chunk -112 240
+End Chunk
+Chunk -96 128
+End Chunk
+Chunk -80 128
+End Chunk
+Chunk -96 144
+End Chunk
+Chunk -80 144
+End Chunk
+Chunk -64 128
+End Chunk
+Chunk -48 128
+End Chunk
+Chunk -64 144
+End Chunk
+Chunk -48 144
+End Chunk
+Chunk -96 160
+End Chunk
+Chunk -80 160
+End Chunk
+Chunk -96 176
+End Chunk
+Chunk -80 176
+End Chunk
+Chunk -64 160
+End Chunk
+Chunk -48 160
+End Chunk
+Chunk -64 176
+End Chunk
+Chunk -48 176
+End Chunk
+Chunk -32 128
+End Chunk
+Chunk -16 128
+End Chunk
+Chunk -32 144
+End Chunk
+Chunk -16 144
+End Chunk
+Chunk 0 128
+End Chunk
+Chunk 16 128
+End Chunk
+Chunk 0 144
+End Chunk
+Chunk 16 144
+End Chunk
+Chunk -32 160
+End Chunk
+Chunk -16 160
+End Chunk
+Chunk -32 176
+End Chunk
+Chunk -16 176
+End Chunk
+Chunk 0 160
+End Chunk
+Chunk 16 160
+End Chunk
+Chunk 0 176
+End Chunk
+Chunk 16 176
+End Chunk
+Chunk -96 192
+End Chunk
+Chunk -80 192
+End Chunk
+Chunk -96 208
+End Chunk
+Chunk -80 208
+End Chunk
+Chunk -64 192
+End Chunk
+Chunk -48 192
+End Chunk
+Chunk -64 208
+End Chunk
+Chunk -48 208
+End Chunk
+Chunk -96 224
+End Chunk
+Chunk -80 224
+End Chunk
+Chunk -96 240
+End Chunk
+Chunk -80 240
+End Chunk
+Chunk -64 224
+End Chunk
+Chunk -48 224
+End Chunk
+Chunk -64 240
+End Chunk
+Chunk -48 240
+End Chunk
+Chunk -32 192
+End Chunk
+Chunk -16 192
+End Chunk
+Chunk -32 208
+End Chunk
+Chunk -16 208
+End Chunk
+Chunk 0 192
+End Chunk
+Chunk 16 192
+End Chunk
+Chunk 0 208
+End Chunk
+Chunk 16 208
+End Chunk
+Chunk -32 224
+End Chunk
+Chunk -16 224
+End Chunk
+Chunk -32 240
+End Chunk
+Chunk 0 224
+End Chunk
+Chunk 16 224
+End Chunk
+Chunk 32 0
+Data AAAAAAAAAAAAAAAAAAAAACBzZXQgdGhlIGRlZmF1bHQAAAAAAAAAAAAAAAAAAAAAbmNlcyBzZXR0aW5ncy4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABkIG1vZGUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIHVzZSB5b3VyIGtleWJvYQAAAAAAAAAAAAAAAAAAAABsaW5nIHRoZSBrZXlib2FyAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Edge
+StartJoin 38.000000 7.000000
+EndJoin 38.000000 9.000000
+Color 0
+Thickness 2
+Flags 0
+End Edge
+End Chunk
+Chunk 48 0
+Data AAAAAAAAAAAAAAAAAAAAACBiZWhhdmlvdXIAb2YgdGgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcmQgdG8gcGVyZm9ybSBhbgAAAAAAAAAAAAAAAAAAAABkIG1vZGUuIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 32 16
+Data Zm9ybWF0aW9ucyBpbiBzZQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHJlc3MgQyB0byBzd2l0Y2gAAAAAAAAAAAAAAAAAAAAAIGtleWJvYXJkAG1vZGUsIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 48 16
+Data cGFyYXRlAGhlbHAgZmlsZQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACB0byBrZXlib2FyZCBtb2QAAAAAAAAAAAAAAAAAAAAAcHJlc3MgQyB0d2ljZSB0bwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 64 0
+Data AAAAAAAAAAAAAAAAAAAAAGUgYXBwAGluIHRoZQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeSBkcmF3aW5nIG9yIHRleAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 80 0
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAdAB3cml0aW5nIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 64 16
+Data LgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGUuAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIGV4aXQga2V5Ym9hcmQgbQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 80 16
+Data AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAb2RlLgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Color AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+End Chunk
+Chunk 32 32
+End Chunk
+Chunk 48 32
+End Chunk
+Chunk 32 48
+End Chunk
+Chunk 48 48
+End Chunk
+Chunk 64 32
+End Chunk
+Chunk 80 32
+End Chunk
+Chunk 64 48
+End Chunk
+Chunk 80 48
+End Chunk
+Chunk 96 0
+End Chunk
+Chunk 112 0
+End Chunk
+Chunk 96 16
+End Chunk
+Chunk 112 16
+End Chunk
+Chunk 128 0
+End Chunk
+Chunk 144 0
+End Chunk
+Chunk 128 16
+End Chunk
+Chunk 144 16
+End Chunk
+Chunk 96 32
+End Chunk
+Chunk 112 32
+End Chunk
+Chunk 96 48
+End Chunk
+Chunk 112 48
+End Chunk
+Chunk 128 32
+End Chunk
+Chunk 144 32
+End Chunk
+Chunk 128 48
+End Chunk
+Chunk 144 48
+End Chunk
+Chunk 32 64
+End Chunk
+Chunk 48 64
+End Chunk
+Chunk 32 80
+End Chunk
+Chunk 48 80
+End Chunk
+Chunk 64 64
+End Chunk
+Chunk 80 64
+End Chunk
+Chunk 64 80
+End Chunk
+Chunk 80 80
+End Chunk
+Chunk 32 96
+End Chunk
+Chunk 48 96
+End Chunk
+Chunk 32 112
+End Chunk
+Chunk 48 112
+End Chunk
+Chunk 64 96
+End Chunk
+Chunk 80 96
+End Chunk
+Chunk 64 112
+End Chunk
+Chunk 80 112
+End Chunk
+Chunk 96 64
+End Chunk
+Chunk 112 64
+End Chunk
+Chunk 96 80
+End Chunk
+Chunk 112 80
+End Chunk
+Chunk 128 64
+End Chunk
+Chunk 144 64
+End Chunk
+Chunk 128 80
+End Chunk
+Chunk 144 80
+End Chunk
+Chunk 96 96
+End Chunk
+Chunk 112 96
+End Chunk
+Chunk 96 112
+End Chunk
+Chunk 112 112
+End Chunk
+Chunk 128 96
+End Chunk
+Chunk 144 96
+End Chunk
+Chunk 128 112
+End Chunk
+Chunk 144 112
+End Chunk
+Chunk 160 0
+End Chunk
+Chunk 176 0
+End Chunk
+Chunk 160 16
+End Chunk
+Chunk 176 16
+End Chunk
+Chunk 192 0
+End Chunk
+Chunk 208 0
+End Chunk
+Chunk 192 16
+End Chunk
+Chunk 208 16
+End Chunk
+Chunk 160 32
+End Chunk
+Chunk 176 32
+End Chunk
+Chunk 160 48
+End Chunk
+Chunk 176 48
+End Chunk
+Chunk 192 32
+End Chunk
+Chunk 208 32
+End Chunk
+Chunk 192 48
+End Chunk
+Chunk 208 48
+End Chunk
+Chunk 224 0
+End Chunk
+Chunk 240 0
+End Chunk
+Chunk 224 16
+End Chunk
+Chunk 240 16
+End Chunk
+Chunk 224 32
+End Chunk
+Chunk 240 32
+End Chunk
+Chunk 224 48
+End Chunk
+Chunk 240 48
+End Chunk
+Chunk 160 64
+End Chunk
+Chunk 176 64
+End Chunk
+Chunk 160 80
+End Chunk
+Chunk 176 80
+End Chunk
+Chunk 192 64
+End Chunk
+Chunk 208 64
+End Chunk
+Chunk 192 80
+End Chunk
+Chunk 208 80
+End Chunk
+Chunk 160 96
+End Chunk
+Chunk 176 96
+End Chunk
+Chunk 160 112
+End Chunk
+Chunk 176 112
+End Chunk
+Chunk 192 96
+End Chunk
+Chunk 208 96
+End Chunk
+Chunk 192 112
+End Chunk
+Chunk 208 112
+End Chunk
+Chunk 224 64
+End Chunk
+Chunk 224 80
+End Chunk
+Chunk 224 96
+End Chunk
+Chunk 224 112
+End Chunk
+Chunk 32 128
+End Chunk
+Chunk 48 128
+End Chunk
+Chunk 32 144
+End Chunk
+Chunk 48 144
+End Chunk
+Chunk 64 128
+End Chunk
+Chunk 80 128
+End Chunk
+Chunk 64 144
+End Chunk
+Chunk 80 144
+End Chunk
+Chunk 32 160
+End Chunk
+Chunk 48 160
+End Chunk
+Chunk 32 176
+End Chunk
+Chunk 48 176
+End Chunk
+Chunk 64 160
+End Chunk
+Chunk 80 160
+End Chunk
+Chunk 64 176
+End Chunk
+Chunk 80 176
+End Chunk
+Chunk 96 128
+End Chunk
+Chunk 112 128
+End Chunk
+Chunk 96 144
+End Chunk
+Chunk 112 144
+End Chunk
+Chunk 128 128
+End Chunk
+Chunk 144 128
+End Chunk
+Chunk 128 144
+End Chunk
+Chunk 144 144
+End Chunk
+Chunk 96 160
+End Chunk
+Chunk 112 160
+End Chunk
+Chunk 96 176
+End Chunk
+Chunk 112 176
+End Chunk
+Chunk 128 160
+End Chunk
+Chunk 144 160
+End Chunk
+Chunk 128 176
+End Chunk
+Chunk 144 176
+End Chunk
+Chunk 32 192
+End Chunk
+Chunk 48 192
+End Chunk
+Chunk 32 208
+End Chunk
+Chunk 48 208
+End Chunk
+Chunk 64 192
+End Chunk
+Chunk 80 192
+End Chunk
+Chunk 64 208
+End Chunk
+Chunk 96 192
+End Chunk
+Chunk 112 192
+End Chunk
+Chunk 160 128
+End Chunk
+Chunk 176 128
+End Chunk
+Chunk 160 144
+End Chunk
+Chunk 176 144
+End Chunk
+Chunk 192 128
+End Chunk
+Chunk 208 128
+End Chunk
+Chunk 160 160
+End Chunk
+Chunk -480 256
+End Chunk
+Chunk -464 256
+End Chunk
+Chunk -448 256
+End Chunk
+Chunk -432 256
+End Chunk
+Chunk -416 256
+End Chunk
+Chunk -400 256
+End Chunk
+Chunk -384 256
+End Chunk
+Chunk -368 256
+End Chunk
+Chunk -352 256
+End Chunk
+Chunk -336 256
+End Chunk
+Chunk -320 256
+End Chunk
+Chunk -304 256
+End Chunk
+Chunk -288 256
+End Chunk
+Chunk -272 256
+End Chunk
+Chunk -256 256
+End Chunk
+Chunk -240 256
+End Chunk
+Chunk -224 256
+End Chunk
+Chunk -208 256
+End Chunk
+Chunk -192 256
+End Chunk
+Chunk -176 256
+End Chunk
+Chunk -160 256
+End Chunk
+Chunk -144 256
+End Chunk
+Chunk -128 256
+End Chunk
+Chunk -112 256
+End Chunk
+Chunk -96 256
+End Chunk
+End Section

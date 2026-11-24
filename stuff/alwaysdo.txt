@@ -1,0 +1,19 @@
+Enable CMake Lines
+
+Add Hardened Runtime
+Add Sandbox with
+- Printing
+- User selected files read write
+- outgoing connections (client)
+Add Signing automatic with Team Tobias Stamm
+Set arch to all for all targets
+Set Only for active arch to no for all targets
+set target to earliest version
+
+dSYM is just a warning, not a requirement!!!
+set debugging symbols to dwarf with dsym for all targets
+strip debug symbols: no for all targets
+OR copy the dsym file of the release build manually to package
+
+Goto folder of packaged archive into Products/Applications and type
+xattr -r -d com.apple.quarantine KaroGraph.app 

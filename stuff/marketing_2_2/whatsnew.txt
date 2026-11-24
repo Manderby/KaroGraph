@@ -1,0 +1,109 @@
+- Tools palette can be in dark or light mode
+- Changing button size and spacing
+- Fixing a potential crash due to comment settings
+- Spaces replacing tab can now be any number from 0 to 32.
+- Removing separate horizontal and vertical scrolling setting
+- Adding a check for Metal rendering engine at startup
+- Using right mouse button for eraser.
+- Improving shader to render triangles perfectly
+- Adding Hindi and Danish language.
+- Changing language no longer requires restart of the application.
+- Modernized icon
+- Overall optimizing UI, code and stability.
+
+
+- 工具面板现在支持深色模式和浅色模式。
+- 调整按钮的大小和间距。
+- 修复因注释设置可能导致的程序崩溃问题。
+- Tab 键替换为空格的数量现在可以设置为 0 到 32 之间的任意值。
+- 移除水平和垂直滚动的独立设置。
+- 在程序启动时添加 Metal 渲染引擎检测。
+- 使用鼠标右键作为橡皮擦。
+- 优化着色器，确保三角形能够完美渲染。
+- 新增印地语和丹麦语支持。
+- 更改语言后无需重新启动应用程序。
+- 更新应用程序图标，使其更加现代化。
+- 全面优化用户界面、代码和程序稳定性。
+
+- Værktøjspaletten kan nu vises i både mørk og lys tilstand.
+- Ændring af knappernes størrelse og afstand.
+- Rettelse af et potentielt nedbrud forårsaget af kommentarindstillinger.
+- Antallet af mellemrum, der erstatter tabulatorer, kan nu indstilles til et vilkårligt tal fra 0 til 32.
+- Fjernelse af separate indstillinger for vandret og lodret rulning.
+- Tilføjelse af kontrol for Metal-renderingsmotoren ved opstart.
+- Brug af højre museknap som viskelæder.
+- Forbedring af shaderen, så trekanter gengives helt præcist.
+- Tilføjelse af understøttelse af hindi og dansk.
+- Ændring af sprog kræver ikke længere genstart af programmet.
+- Opdateret og moderniseret ikon.
+- Generel optimering af brugergrænseflade, kode og stabilitet.
+
+
+- La palette d’outils peut désormais être affichée en mode sombre ou clair.
+- Modification de la taille des boutons et de leur espacement.
+- Correction d’un risque potentiel de plantage lié aux paramètres des commentaires.
+- Le nombre d’espaces remplaçant une tabulation peut désormais être défini librement entre 0 et 32.
+- Suppression des paramètres distincts pour le défilement horizontal et vertical.
+- Ajout d’une vérification du moteur de rendu Metal au démarrage.
+- Utilisation du bouton droit de la souris comme gomme.
+- Amélioration du shader pour garantir un rendu parfait des triangles.
+- Ajout des langues hindi et danoise.
+- Le changement de langue ne nécessite plus de redémarrer l’application.
+- Modernisation de l’icône de l’application.
+- Optimisation générale de l’interface utilisateur, du code et de la stabilité.
+
+
+- Die Werkzeugpalette kann jetzt im Dunkel- oder Hellmodus angezeigt werden.
+- Anpassung der Schaltflächengröße und Abstände.
+- Behebung eines möglichen Absturzes aufgrund der Kommentareinstellungen.
+- Die Anzahl der Leerzeichen, die einen Tabulator ersetzen, kann nun frei zwischen 0 und 32 eingestellt werden.
+- Entfernung der separaten Einstellungen für horizontales und vertikales Scrollen.
+- Hinzufügen einer Überprüfung der Metal-Rendering-Engine beim Start.
+- Verwendung der rechten Maustaste als Radiergummi.
+- Verbesserung des Shaders, um Dreiecke perfekt darzustellen.
+- Hinzufügen der Sprachen Hindi und Dänisch.
+- Ein Sprachwechsel erfordert keinen Neustart der Anwendung mehr.
+- Modernisiertes App-Symbol.
+- Allgemeine Optimierung der Benutzeroberfläche, des Codes und der Stabilität.
+
+
+- टूल पैलेट अब डार्क और लाइट मोड दोनों में उपलब्ध है।
+- बटनों के आकार और उनके बीच की दूरी में बदलाव।
+- कमेंट सेटिंग्स के कारण होने वाले संभावित क्रैश की समस्या को ठीक किया गया।
+- Tab की जगह इस्तेमाल होने वाले स्पेस की संख्या अब 0 से 32 के बीच अपनी पसंद के अनुसार सेट की जा सकती है।
+- क्षैतिज और ऊर्ध्वाधर स्क्रॉलिंग के लिए अलग-अलग सेटिंग्स हटा दी गई हैं।
+- स्टार्टअप के दौरान Metal रेंडरिंग इंजन की जाँच करने की सुविधा जोड़ी गई।
+- माउस के दाएँ बटन का उपयोग अब इरेज़र के रूप में किया जा सकता है।
+- त्रिभुजों को पूरी तरह सटीक रूप से रेंडर करने के लिए शेडर में सुधार किया गया।
+- हिंदी और डेनिश भाषाओं का समर्थन जोड़ा गया।
+- भाषा बदलने के लिए अब एप्लिकेशन को रीस्टार्ट करने की आवश्यकता नहीं है।
+- एप्लिकेशन आइकन को आधुनिक रूप दिया गया।
+- यूज़र इंटरफ़ेस, कोड और स्थिरता में समग्र सुधार और अनुकूलन किया गया।
+
+
+- ツールパレットがダークモードとライトモードの両方に対応しました。
+- ボタンのサイズと間隔を変更しました。
+- コメント設定が原因で発生する可能性のあるクラッシュを修正しました。
+- Tabキーをスペースに置き換える際のスペース数を、0～32の範囲で自由に設定できるようになりました。
+- 水平方向と垂直方向のスクロールに関する個別設定を削除しました。
+- 起動時にMetalレンダリングエンジンをチェックする機能を追加しました。
+- マウスの右ボタンを消しゴムとして使用できるようになりました。
+- 三角形を正確に描画できるよう、シェーダーを改善しました。
+- ヒンディー語とデンマーク語を追加しました。
+- アプリケーションを再起動せずに言語を変更できるようになりました。
+- アプリアイコンをモダンなデザインに刷新しました。
+- ユーザーインターフェース、コード、安定性を全般的に最適化しました。
+
+
+- La paleta de herramientas ahora está disponible en modo oscuro y claro.
+- Se ha modificado el tamaño de los botones y el espaciado entre ellos.
+- Se ha corregido un posible fallo de la aplicación causado por la configuración de los comentarios.
+- La cantidad de espacios que sustituye a una tabulación ahora se puede configurar libremente entre 0 y 32.
+- Se han eliminado los ajustes independientes para el desplazamiento horizontal y vertical.
+- Se ha añadido una comprobación del motor de renderizado Metal durante el inicio.
+- Ahora se puede utilizar el botón derecho del ratón como borrador.
+- Se ha mejorado el shader para garantizar una representación perfecta de los triángulos.
+- Se han añadido los idiomas hindi y danés.
+- Ya no es necesario reiniciar la aplicación para cambiar el idioma.
+- Se ha modernizado el icono de la aplicación.
+- Se han optimizado en general la interfaz de usuario, el código y la estabilidad.

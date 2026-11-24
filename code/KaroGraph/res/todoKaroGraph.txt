@@ -1,0 +1,68 @@
+Bugs:
+- Code comments not working
+- Keyboard input does not work when only the toolbar is visible.
+- sometimes, paste is arbitrarly positioned
+- Double escape does not work always.
+- Fix initial document window size and position
+
+- Printing on multiple pages prints too many pages
+- Can not exit printing utility window after printing. Happens when modal window is open and another app is activated.
+
+Nice to haves:
+- OpenGL antialising. Especially for gridlines when zoomed out.
+- OpenGL and Metal have different alpha handlings. See "No Symbol". Correction made in karoEmitOpenGLToPixelBuffer
+- Metal triangle smoothing different than OpenGL
+- dot pattern overflows border in export
+- After returning from utility window, middle click acts like left click sometimes
+- Done button with enter and escape
+- Draw images in float buffer directly
+- CPU high when hovering over background spaces
+- Too many design updates
+- Arrow changing is very fiddly in the center when adding an arrow.
+- Undo structure with deselected objects is erroneous.
+
+Aftermath:
+- Full Test
+- Releasen
+- Prototional material
+
+
+
+In a future version
+===================
+
+- Tab windowing does not work anymore. Reintroduce it.
+- Resize tools window based on position top or bottom
+- Make line thickness variable
+- alt drawing should become pipette
+- Progress bar
+- GLSL
+- Minor grid lines are too weak when printing.
+- export to svg must convert htmlentities like &
+- Textfields with Karo unit should change when having checkerboard raster.
+- Revert to last saved missing
+- Add lightbox when modal.
+- naMakeIntWithIntegerDouble naMakeIntWithIntegerFloat
+- Saving, printing... make progress
+- Big symbols in isometric does not work good.
+- symbol editor units
+- Undo limitation
+- shift-drawing in non-square grids for other axis
+- Paste with floating selection
+- Threaded export, load, save
+- Dark background
+- Graustufen umdrehen
+- Symbol actions (Copy, Open from file, ...)
+- Jump positions
+- Curves and Circles
+- Button or keyboard shortcut für Fullscreen
+- CopyPasteStrings out of KaroGraph
+- Paste PlainText with Detection of h and v lines
+- Erase whole words and lines with ALT
+- Measure distances
+- PNG, JPG, BMP export
+- line thicknesses: only imprevement I hope gets added is the ability to be more accurate than .5 .25, .5, .75 would come in handy
+- Different fonts. Text size
+- UTF8 support, text edit support.
+- Quick Centering in rect
+- Windows version
