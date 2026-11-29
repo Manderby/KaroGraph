@@ -198,7 +198,7 @@ void karoEmitOpenGLToPixelBuffer(const KaroOutputContext* context, KaroPixelBuff
   // Therefore, we introduce a correction to perceptual here. todo
   NAByte* alphaPtr = &buffer->buf[3];
   for(size_t i = 0; i < imageByteCount; i += buffer->bytesPerPixel) {
-    *alphaPtr = naPow(((float)*alphaPtr / 255.f), 1. / 2.2) * 255.f;
+    *alphaPtr = (NAByte)(naPowf(((float)*alphaPtr / 255.f), 1.f / 2.2f) * 255.f);
     alphaPtr += 4;
   }
 }

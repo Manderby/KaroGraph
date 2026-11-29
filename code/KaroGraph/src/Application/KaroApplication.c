@@ -99,10 +99,12 @@ KARO_DEF void karoPreStartupApplication(void* arg) {
     karoSetPrefsGraphicsEngine(KARO_GRAPHICS_ENGINE_OPENGL);
   }
   
-  karo_app->offscreenRendererMetalContext = karoAllocOutputContext(
-    KARO_DRAW_TARGET_METAL,
-    NA_NULL,
-    NA_FALSE);
+  #if NA_OS == NA_OS_MAC_OS_X
+    karo_app->offscreenRendererMetalContext = karoAllocOutputContext(
+      KARO_DRAW_TARGET_METAL,
+      NA_NULL,
+      NA_FALSE);
+  #endif
   karo_app->offscreenRendererOpenGLContext = karoAllocOutputContext(
     KARO_DRAW_TARGET_OPENGL,
     NA_NULL,
